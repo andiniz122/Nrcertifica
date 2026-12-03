@@ -4,21 +4,26 @@ import InstagramToken from '../models/InstagramToken'
 // Publicação pela API do Instagram. Fluxo: cria um contêiner por imagem,
 // espera o contêiner ficar FINISHED e chama media_publish.
 //
-// Dois jeitos de conectar (IG_LOGIN):
-//   instagram (padrão)  API com login do Instagram, graph.instagram.com. Não
+// Dois jeitos de conectar (IG_LOGIN, ou detectado pelo prefixo do token):
+//   instagram           API com login do Instagram, graph.instagram.com. Não
 //                       precisa de Página do Facebook. O token dura 60 dias e
 //                       é renovado sozinho toda semana (guardado no banco).
-//   facebook            API com login do Facebook, graph.facebook.com, token de
-//                       usuário do sistema que não expira.
+//   facebook            graph.facebook.com, token de usuário do sistema que não
+//                       expira (é o que o painel "login unificado" gera). Sem
+//                       renovação.
 //
 // Env:
 //   IG_USER_ID        id da conta do Instagram (não é o @)
 //   IG_ACCESS_TOKEN   token inicial
-//   IG_LOGIN          instagram | facebook
+//   IG_LOGIN          opcional: instagram | facebook
 //   META_GRAPH_VERSION opcional, ex.: v23.0
 
 const VERSAO = process.env.META_GRAPH_VERSION || 'v23.0'
-const LOGIN_INSTAGRAM = (process.env.IG_LOGIN || 'instagram') !== 'facebook'
+// Sem IG_LOGIN, decide pelo token: tokens do login do Instagram começam com
+// "IG"; tokens de usuário do sistema / login do Facebook começam com "EA".
+const LOGIN_INSTAGRAM = process.env.IG_LOGIN
+  ? process.env.IG_LOGIN !== 'facebook'
+  : (process.env.IG_ACCESS_TOKEN || '').startsWith('IG')
 const HOST = LOGIN_INSTAGRAM ? 'https://graph.instagram.com' : 'https://graph.facebook.com'
 const BASE = `${HOST}/${VERSAO}`
 const RENOVAR_A_CADA_MS = 7 * 24 * 3600_000

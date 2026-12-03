@@ -9,25 +9,22 @@ Publica sozinho no @nrcertifica os posts aprovados da fila.
 
 ## 1. Criar o app da Meta (uma vez)
 
-O robô usa a **API do Instagram com login do Instagram** (padrão, `IG_LOGIN=instagram`). Não precisa de Página do Facebook. O painel de desenvolvedor só aceita login com um Facebook pessoal (qualquer perfil serve, é só para administrar o app).
+O painel de desenvolvedor só aceita login com um Facebook pessoal, e o app precisa estar ligado ao portfólio empresarial onde está o @nrcertifica (o Facebook pessoal precisa ter controle total nesse portfólio).
 
-1. Em developers.facebook.com, clique em **Log in** e entre com um Facebook pessoal. Na primeira vez, a Meta pede para **se registrar como desenvolvedor** (aceitar os termos e confirmar o e-mail ou o telefone).
-2. Abra **Meus apps > Criar app**. No caso de uso, escolha **Gerenciar mensagens e conteúdo no Instagram**. Se pedir um portfólio empresarial, escolha o da NR Certifica (ou pule).
-3. No painel do app, abra **Casos de uso > Instagram > Personalizar > Configuração da API com login do Instagram**.
-4. Em **Gerar tokens de acesso**, clique em **Adicionar conta**, entre com o Instagram @nrcertifica e autorize. Depois clique em **Gerar token** e copie o token.
-5. Na mesma linha da conta aparece o **ID** do Instagram: esse é o `IG_USER_ID`.
+1. Em developers.facebook.com, entre com o Facebook pessoal e crie o app com o caso de uso **Gerenciar mensagens e conteúdo no Instagram**.
+2. Em **Casos de uso > Instagram > Personalizar > Configuração da API com login**, escolha o portfólio da NR Certifica.
+3. **Etapa 1:** crie uma configuração (a padrão serve). Ela gera um **token de usuário do sistema que não expira**, com `instagram_basic` e `instagram_content_publish` (as outras permissões que vierem junto não atrapalham).
+4. **Etapa 2:** na linha do @nrcertifica, clique em **Gerar token** e copie. O número embaixo do nome da conta é o `IG_USER_ID` (o do @nrcertifica é `17841474109923435`).
 
-O token vale 60 dias, mas o robô renova sozinho toda semana (o token novo fica guardado no banco). Se o robô ficar parado mais de 60 dias, gere um token novo no passo 4.
-
-Alternativa: com uma Página do Facebook ligada ao Instagram e um usuário do sistema no Gerenciador de Negócios, use `IG_LOGIN=facebook` e um token de usuário do sistema que não expira.
+O robô detecta o tipo de token sozinho: token que começa com `EA` (usuário do sistema) usa graph.facebook.com e nunca precisa ser renovado; token que começa com `IG` (login do Instagram, 60 dias) usa graph.instagram.com e é renovado toda semana. Para forçar, use `IG_LOGIN=facebook` ou `IG_LOGIN=instagram`.
 
 ## 2. Configurar a VPS
 
 No `.env.local` da VPS (`/NRCERTIFICA/nrcertifica/.env.local`), acrescente:
 
 ```
-IG_USER_ID=1784...
-IG_ACCESS_TOKEN=IGAA...
+IG_USER_ID=17841474109923435
+IG_ACCESS_TOKEN=EAA...(o token gerado na Etapa 2)
 CRON_SECRET=<rode: openssl rand -hex 32>
 ```
 
