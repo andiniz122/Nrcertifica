@@ -5,9 +5,9 @@ import { useEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
 
 // IDs vêm do ambiente para poder ligar/desligar sem mexer no código.
-// NEXT_PUBLIC_GA4_ID=G-XXXXXXX. Pixel padrão: dataset "NR Certifica Site".
+// Padrões: GA4 e Pixel "NR Certifica Site"; as variáveis só sobrescrevem.
 const GADS_ID = process.env.NEXT_PUBLIC_GADS_ID || 'AW-971253223'
-const GA4_ID = process.env.NEXT_PUBLIC_GA4_ID || ''
+const GA4_ID = process.env.NEXT_PUBLIC_GA4_ID || 'G-P4SPNBJBE6'
 const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || '4503952363187876'
 
 function PixelPageView() {
