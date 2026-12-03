@@ -1,3 +1,4 @@
+import { FaqCurso } from './FaqCurso'
 import Link from 'next/link'
 import { Header } from './Header'
 import { Footer } from './Footer'
@@ -209,6 +210,8 @@ export async function PaginaCursoLivre({
             </div>
           </div>
         </section>
+
+        <FaqCurso curso={CURSO} />
 
         {/* ── CTA FINAL ── */}
         <section className="py-16 px-4 bg-brand-red text-white text-center">

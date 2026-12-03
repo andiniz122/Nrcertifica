@@ -77,6 +77,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
+
+  // Verificação do Google Search Console pela meta tag (opcional; DNS também serve)
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
