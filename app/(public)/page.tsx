@@ -18,9 +18,9 @@ import FaixaEmpresas from '../../components/FaixaEmpresas'
 const BASE = SITE.url
 
 export const metadata: Metadata = {
-  title: 'Cursos NR e de Elétrica Online com Certificado — NR-10, Elétrica Predial, Comandos e Arduino',
+  title: 'Certificado NR Online: Cursos NR-10, NR-35, NR-06 e NR-12',
   description:
-    'Faça seu curso de NR-10, NR-12, NR-35 ou NR-06 online, ou as formações técnicas em Elétrica Predial (120h), Comandos Elétricos (40h) e Arduino e Automação (40h). Certificado emitido por Engenheiro responsável técnico CREA 254516/MG.',
+    'Cursos NR online com certificado: NR-10, NR-10 SEP, NR-35, NR-18, NR-12 e NR-06. Estude no seu ritmo, faça a prova e receba o certificado NR em PDF na hora, com código de validação e responsável técnico CREA 254516/MG.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'NR Certifica — Cursos NR e Elétrica Online com Certificado Válido',
@@ -123,8 +123,8 @@ export default async function Home() {
               </p>
               <h1 className="font-display font-extrabold uppercase leading-[1.06] text-4xl lg:text-[38px] xl:text-[44px] mb-5">
                 Cursos NR online
-                <span className="block text-brand-gold">para quem precisa</span>
-                <span className="block text-brand-gold">estar preparado.</span>
+                <span className="block text-brand-gold">com certificado</span>
+                <span className="block text-brand-gold">na hora.</span>
               </h1>
               <p className="text-white text-lg mb-3">
                 {CURSOS_ATIVOS.filter(c => c.nr.startsWith('NR')).map(c => c.nr).join(' • ')}

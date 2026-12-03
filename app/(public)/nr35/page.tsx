@@ -62,7 +62,7 @@ export default async function LandingNR35() {
                 🏗️ NR-35 — Curso Online com Certificado
               </span>
               <h1 className="font-display text-3xl md:text-4xl font-bold mt-2 mb-4 leading-tight">
-                NR-35: Trabalho em Altura
+                Curso NR-35 Online: Trabalho em Altura
               </h1>
               <p className="text-gray-300 mb-6">
                 Curso obrigatório para trabalhadores que atuam acima de 2 metros. 8 horas,

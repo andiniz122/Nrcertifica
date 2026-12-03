@@ -64,7 +64,7 @@ export default async function LandingNR10SEP() {
                 ⚡ NR-10 SEP — Curso Online com Certificado
               </span>
               <h1 className="font-display text-3xl md:text-4xl font-bold mt-2 mb-4 leading-tight">
-                NR-10 SEP: Segurança em Sistemas Elétricos de Potência
+                Curso NR-10 SEP Online: Segurança em Sistemas Elétricos de Potência
               </h1>
               <p className="text-gray-300 mb-6">
                 Complemento obrigatório ao NR-10 Básico para quem trabalha com sistemas de alta tensão.

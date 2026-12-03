@@ -112,6 +112,8 @@ export type Curso = {
   nr: string
   nome: string
   nomeCurto: string
+  /** H1 da landing, quando diferente de `nome` (SEO). */
+  h1?: string
   /** Nome da credencial no JSON-LD. Default: `Certificado de treinamento ${nr}`. */
   credencial?: string
   tituloSeo: string
@@ -177,9 +179,9 @@ export const CURSOS: Curso[] = [
     nr: 'NR-10 SEP',
     nome: 'NR-10 SEP — Segurança no Sistema Elétrico de Potência',
     nomeCurto: 'NR-10 SEP — Sistema Elétrico de Potência',
-    tituloSeo: 'Curso NR-10 SEP Online 40h com Certificado',
+    tituloSeo: 'Curso SEP Online (NR-10 SEP) 40h com Certificado',
     descricaoSeo:
-      'Curso NR-10 SEP (Sistema Elétrico de Potência) online, 40 horas EAD, complementar ao NR-10 Básico. Exigido de quem atua em geração, transmissão e distribuição de energia. Certificado com responsável técnico CREA 254516/MG.',
+      'Curso SEP online (NR-10 SEP, Sistema Elétrico de Potência), 40 horas EAD, complementar ao NR-10 Básico. Para quem atua em geração, transmissão e distribuição de energia. Certificado em PDF com responsável técnico CREA 254516/MG.',
     descricaoOg:
       'NR-10 SEP online: 40h EAD, complementar ao Básico. Prova online e certificado PDF imediato. CREA 254516/MG.',
     cargaHoraria: '40h',
@@ -187,6 +189,8 @@ export const CURSOS: Curso[] = [
     workload: 'PT40H',
     preco: 127,
     keywords: [
+      'curso SEP',
+      'curso SEP online',
       'curso NR-10 SEP online',
       'NR-10 sistema elétrico de potência',
       'NR-10 SEP com certificado',
@@ -207,9 +211,9 @@ export const CURSOS: Curso[] = [
     nr: 'NR-35',
     nome: 'NR-35 — Trabalho em Altura',
     nomeCurto: 'NR-35 — Trabalho em Altura',
-    tituloSeo: 'Curso NR-35 Trabalho em Altura Online 8h com Certificado',
+    tituloSeo: 'Curso NR-35 Online com Certificado — Trabalho em Altura 8h',
     descricaoSeo:
-      'Curso NR-35 Trabalho em Altura online, 8 horas EAD, com certificado emitido sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG). Prova online e certificado PDF automático após a aprovação.',
+      'Curso NR-35 online de Trabalho em Altura, 8 horas EAD. Faça a prova online e receba o certificado NR-35 em PDF na hora, emitido sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
     descricaoOg:
       'NR-35 online: 8h EAD, prova online e certificado PDF imediato. Responsável técnico CREA 254516/MG.',
     cargaHoraria: '8h',
@@ -218,6 +222,8 @@ export const CURSOS: Curso[] = [
     preco: 67,
     keywords: [
       'curso NR-35 online',
+      'NR-35 online',
+      'NR35 online',
       'NR-35 trabalho em altura',
       'NR-35 com certificado',
       'treinamento trabalho em altura EAD',
@@ -311,9 +317,9 @@ export const CURSOS: Curso[] = [
     nr: 'NR-06',
     nome: 'NR-06 — Equipamentos de Proteção Individual (EPI)',
     nomeCurto: 'NR-06 — EPI',
-    tituloSeo: 'Curso NR-06 EPI Online 4h com Certificado',
+    tituloSeo: 'Curso NR-06 Online com Certificado — EPI 4h',
     descricaoSeo:
-      'Curso NR-06 sobre Equipamentos de Proteção Individual online, 4 horas EAD. Seleção, uso, conservação e descarte de EPIs. Certificado emitido sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
+      'Curso NR-06 online sobre Equipamentos de Proteção Individual, 4 horas EAD: seleção, uso, conservação e descarte de EPIs. Certificado NR-06 em PDF na hora, sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
     descricaoOg:
       'NR-06 online: 4h EAD sobre EPI, prova online e certificado PDF imediato. CREA 254516/MG.',
     cargaHoraria: '4h',
@@ -322,6 +328,7 @@ export const CURSOS: Curso[] = [
     preco: 47,
     keywords: [
       'curso NR-06 online',
+      'certificado NR-06',
       'NR-06 EPI',
       'curso de EPI com certificado',
       'treinamento EPI EAD',
@@ -342,11 +349,12 @@ export const CURSOS: Curso[] = [
     // profissional. O campo `nr` e reaproveitado como etiqueta na vitrine.
     nr: 'ELÉTRICA',
     nome: 'Instalações Elétricas Prediais',
+    h1: 'Curso de Eletricidade Predial: Instalações Elétricas Prediais',
     nomeCurto: 'Elétrica Predial — 120h',
     credencial: 'Certificado de capacitação profissional em Instalações Elétricas Prediais',
-    tituloSeo: 'Curso de Elétrica Predial 120h Online com Certificado — Instalações Residenciais',
+    tituloSeo: 'Curso de Eletricidade Predial Online 120h com Certificado',
     descricaoSeo:
-      'Curso de elétrica predial online, 120 horas EAD em 8 módulos: eletricidade básica, eletrônica aplicada, padrão de entrada, projeto pela NBR 5410, dimensionamento e proteção, aterramento e SPDA, luminotécnica e manutenção predial. Prova online e certificado PDF imediato, sob responsabilidade técnica de Engenheiro Eletricista CREA 254516/MG.',
+      'Curso de eletricidade predial online, 120 horas EAD: projeto pela NBR 5410, dimensionamento, proteção, aterramento, SPDA, iluminação e manutenção predial. Certificado PDF na hora, responsável técnico Engenheiro Eletricista CREA 254516/MG.',
     descricaoOg:
       'Elétrica Predial 120h online: projeto pela NBR 5410, dimensionamento, aterramento e luminotécnica. Certificado PDF imediato. CREA 254516/MG.',
     cargaHoraria: '120h',
@@ -355,6 +363,8 @@ export const CURSOS: Curso[] = [
     preco: 297,
     validadeAnos: 0,
     keywords: [
+      'eletricidade predial',
+      'curso de eletricidade predial',
       'curso de elétrica predial online',
       'curso de eletricista residencial com certificado',
       'curso de instalações elétricas 120 horas',

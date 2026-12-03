@@ -92,7 +92,7 @@ export async function PaginaCursoLivre({
                 <Icone className="w-3.5 h-3.5" /> Curso Online com Certificado
               </span>
               <h1 className="font-display text-3xl md:text-4xl font-bold mt-2 mb-4 leading-tight">
-                {CURSO.nome}
+                {CURSO.h1 ?? CURSO.nome}
               </h1>
               <p className="text-gray-300 mb-6">{chamada}</p>
               <div className="flex flex-wrap gap-4 text-sm text-gray-300 mb-8">
