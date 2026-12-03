@@ -24,6 +24,14 @@ export default function Checkout() {
   // Carrinho mudou: o desconto precisa ser revalidado
   useEffect(() => { setCupomAplicado(null) }, [itens.length])
 
+  // Cupom do pop-up de captação: já entra preenchido
+  useEffect(() => {
+    try {
+      const salvo = localStorage.getItem('nrc_cupom')
+      if (salvo) setCupomInput((v) => v || salvo)
+    } catch {}
+  }, [])
+
   useEffect(() => {
     if (status === 'loading') return
     if (!session) {

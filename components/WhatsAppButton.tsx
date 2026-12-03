@@ -5,7 +5,7 @@ import * as React from 'react'
 import { usePathname } from 'next/navigation'
 import { rastrear } from '../lib/analytics'
 
-const NUMERO = '5531996178844'
+export const NUMERO = '5531996178844'
 
 const MENSAGENS: Record<string, string> = {
   '/nr10': 'Ola! Tenho uma duvida sobre o curso NR-10.',

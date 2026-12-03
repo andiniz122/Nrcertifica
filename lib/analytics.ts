@@ -12,6 +12,7 @@ type Evento =
   | { nome: 'begin_checkout'; itens: ItemAnalytics[]; total: number }
   | { nome: 'purchase'; itens?: ItemAnalytics[]; total?: number; orderId: string }
   | { nome: 'whatsapp_click'; pagina: string }
+  | { nome: 'lead'; pagina: string; curso?: string }
 
 const META: Record<Evento['nome'], string> = {
   view_item: 'ViewContent',
@@ -19,6 +20,7 @@ const META: Record<Evento['nome'], string> = {
   begin_checkout: 'InitiateCheckout',
   purchase: 'Purchase',
   whatsapp_click: 'Contact',
+  lead: 'Lead',
 }
 
 function gaItens(itens: ItemAnalytics[]) {
@@ -37,6 +39,12 @@ export function rastrear(ev: Evento): void {
       'total' in ev && typeof ev.total === 'number'
         ? ev.total
         : itens.reduce((s, i) => s + (i.preco || 0), 0)
+
+    if (ev.nome === 'lead') {
+      gtag?.('event', 'generate_lead', { method: 'popup_cupom', page_path: ev.pagina, item_id: ev.curso })
+      fbq?.('track', 'Lead', { content_name: ev.curso || ev.pagina })
+      return
+    }
 
     if (ev.nome === 'whatsapp_click') {
       gtag?.('event', 'generate_lead', { method: 'whatsapp', page_path: ev.pagina })

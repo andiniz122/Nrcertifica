@@ -5,6 +5,7 @@ import { Analytics } from '../components/Analytics'
 import './globals.css'
 import { Providers } from './providers'
 import { WhatsAppButton } from '../components/WhatsAppButton'
+import { PopupCupom } from '../components/PopupCupom'
 import { JsonLd } from '../components/JsonLd'
 import { SITE } from '../lib/seo'
 import { schemaBase } from '../lib/schemas'
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={schemaBase} />
         <Providers>{children}</Providers>
         <WhatsAppButton />
+        <PopupCupom />
         <Analytics />
       </body>
     </html>

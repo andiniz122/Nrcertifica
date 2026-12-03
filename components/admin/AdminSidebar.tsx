@@ -5,7 +5,7 @@ import {
   LayoutDashboard, Users, Award, ShoppingBag,
   BookOpen, Upload, LogOut, ExternalLink, Settings
 } from 'lucide-react'
-import { BarChart3, ShoppingCart } from 'lucide-react'
+import { BarChart3, ShoppingCart, UserPlus } from 'lucide-react'
 import { signOut } from 'next-auth/react'
 
 const MENU = [
@@ -13,6 +13,7 @@ const MENU = [
   { href: '/admin/alunos', label: 'Alunos', icon: Users },
   { href: '/admin/pedidos', label: 'Pedidos', icon: ShoppingBag },
   { href: '/admin/recuperacao', label: 'Recuperar carrinhos', icon: ShoppingCart },
+  { href: '/admin/leads', label: 'Leads', icon: UserPlus },
   { href: '/admin/atribuicao', label: 'Atribuição', icon: BarChart3 },
   { href: '/admin/certificados', label: 'Certificados', icon: Award },
   { href: '/admin/cursos', label: 'Cursos', icon: BookOpen },
