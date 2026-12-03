@@ -1,3 +1,4 @@
+import { FaqCurso } from '../../../components/FaqCurso'
 import Link from 'next/link'
 import { Header } from '../../../components/Header'
 import { Footer } from '../../../components/Footer'
@@ -169,6 +170,8 @@ export default async function LandingNR35() {
             </div>
           </div>
         </section>
+
+        <FaqCurso curso={CURSO} />
 
         {/* ── CTA FINAL ── */}
         <section className="py-16 px-4 bg-brand-red text-white text-center">
