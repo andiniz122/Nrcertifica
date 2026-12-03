@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { CURSOS_ATIVOS, RESPONSAVEL, absUrl } from '../lib/seo'
+import { GUIAS } from '../lib/guias'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
@@ -19,6 +20,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
 
     { path: RESPONSAVEL.rota, freq: 'monthly', prio: 0.75 },
+
+    // Guias de conteúdo
+    { path: '/guias', freq: 'weekly', prio: 0.7 },
+    ...GUIAS.map((g) => ({ path: `/guias/${g.slug}`, freq: 'monthly' as const, prio: 0.7 })),
   ]
 
   return paginas.map((p) => ({

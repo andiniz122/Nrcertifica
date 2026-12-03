@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ChevronDown } from 'lucide-react'
 import type { Curso } from '../lib/seo'
 import { RESPONSAVEL } from '../lib/seo'
+import { GUIAS } from '../lib/guias'
 
 // Perguntas frequentes da página de curso. As respostas são montadas a partir
 // dos dados já validados em lib/seo.ts (carga horária, reciclagem, base
@@ -70,6 +71,7 @@ function perguntas(curso: Curso): Pergunta[] {
 
 export function FaqCurso({ curso }: { curso: Curso }) {
   const itens = perguntas(curso)
+  const guias = GUIAS.filter((g) => g.rotaCurso === curso.rota)
   return (
     <section className="py-16 px-4 bg-white">
       <div className="max-w-3xl mx-auto">
@@ -85,6 +87,17 @@ export function FaqCurso({ curso }: { curso: Curso }) {
             </details>
           ))}
         </div>
+        {guias.length > 0 && (
+          <p className="mt-6 text-center text-sm text-gray-600">
+            Quer entender melhor?{' '}
+            {guias.map((g, i) => (
+              <span key={g.slug}>
+                {i > 0 && ' · '}
+                <Link href={`/guias/${g.slug}`} className="text-brand-red underline">{g.titulo}</Link>
+              </span>
+            ))}
+          </p>
+        )}
       </div>
     </section>
   )

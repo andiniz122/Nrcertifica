@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Mail, Shield, MessageCircle, BadgeCheck } from 'lucide-react'
+import { Mail, Shield, MessageCircle, BadgeCheck, BookOpen } from 'lucide-react'
 import { Logo } from './Logo'
 import { CURSOS, SITE, RESPONSAVEL } from '../lib/seo'
 
@@ -48,6 +48,11 @@ export function Footer() {
             <li>
               <Link href="/validar" className="hover:text-white transition-colors flex items-center gap-1.5">
                 <Shield className="w-3.5 h-3.5" /> Validar certificado
+              </Link>
+            </li>
+            <li>
+              <Link href="/guias" className="hover:text-white transition-colors flex items-center gap-1.5">
+                <BookOpen className="w-3.5 h-3.5" /> Guias
               </Link>
             </li>
             <li>
