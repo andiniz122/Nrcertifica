@@ -1,5 +1,6 @@
 'use client'
 import { useState, useEffect } from 'react'
+import { rastrear } from '../../../lib/analytics'
 import { useCart } from '../../../components/CartProvider'
 import { Header } from '../../../components/Header'
 import { Footer } from '../../../components/Footer'
@@ -90,6 +91,12 @@ export default function Checkout() {
 
       const data = await res.json()
       if (!res.ok) throw new Error(data.error || 'Erro ao criar pedido')
+
+      rastrear({
+        nome: 'begin_checkout',
+        itens: itens.map((i) => ({ slug: i.slug, titulo: i.titulo, preco: i.preco })),
+        total: cupomAplicado?.total ?? total,
+      })
 
       // Redireciona para o Checkout Pro do Mercado Pago
       window.location.href = data.checkout_url

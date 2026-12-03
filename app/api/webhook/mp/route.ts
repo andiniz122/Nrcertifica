@@ -4,6 +4,8 @@ import Order from '../../../../models/Order'
 import Enrollment from '../../../../models/Enrollment'
 import Course from '../../../../models/Course'
 import { registrarUsoCupom } from '../../../../lib/cupom'
+import User from '../../../../models/User'
+import { enviarCompraMeta } from '../../../../lib/metaCapi'
 import { MercadoPagoConfig, Payment } from 'mercadopago'
 
 const mp = new MercadoPagoConfig({ accessToken: process.env.MP_ACCESS_TOKEN! })
@@ -98,6 +100,25 @@ export async function POST(req: NextRequest) {
       }
 
       console.log(`[WEBHOOK MP] Pedido ${orderId} aprovado. Matrículas criadas.`)
+
+      // Conversão no servidor (Meta CAPI). Falha aqui nunca afeta a matrícula.
+      try {
+        const u = (await User.findById(order.usuario_id).select('email telefone').lean()) as any
+        const toque = (order as any).atribuicao?.last?.fbclid
+          ? (order as any).atribuicao.last
+          : (order as any).atribuicao?.first
+        await enviarCompraMeta({
+          orderId: String(order._id),
+          total: order.total,
+          slugs: order.itens.map((i: any) => i.slug).filter(Boolean),
+          email: u?.email,
+          telefone: u?.telefone,
+          fbclid: toque?.fbclid,
+          fbclidTs: toque?.ts,
+        })
+      } catch (e) {
+        console.error('[WEBHOOK MP] Falha ao enviar conversão Meta:', e)
+      }
     } else if (['cancelled', 'rejected'].includes(mpPayment.status!)) {
       await Order.findByIdAndUpdate(orderId, { status: 'cancelado' })
     }
