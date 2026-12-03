@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { connectDB } from '../../../../lib/db'
 import InstagramPost from '../../../../models/InstagramPost'
-import { instagramConfigurado, publicarNoInstagram } from '../../../../lib/instagram'
+import { instagramConfigurado, publicarNoInstagram, renovarTokenSeNecessario } from '../../../../lib/instagram'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 300
@@ -18,6 +18,7 @@ export async function POST(req: NextRequest) {
   if (!instagramConfigurado()) return NextResponse.json({ ok: false, motivo: 'instagram_nao_configurado' })
 
   await connectDB()
+  await renovarTokenSeNecessario().catch((e) => console.error('[INSTAGRAM] renovar token', e))
   // Destrava posts presos em "publicando" há mais de 15 min (processo caiu no meio).
   await InstagramPost.updateMany(
     { status: 'publicando', publicandoDesde: { $lt: new Date(Date.now() - 15 * 60_000) } },

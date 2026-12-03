@@ -1,16 +1,64 @@
 import { SITE } from './seo'
+import InstagramToken from '../models/InstagramToken'
 
-// Publicação pela API do Instagram (login do Facebook / conta profissional
-// ligada a uma Página). Fluxo: cria um contêiner por imagem, espera o
-// contêiner ficar FINISHED e chama media_publish.
+// Publicação pela API do Instagram. Fluxo: cria um contêiner por imagem,
+// espera o contêiner ficar FINISHED e chama media_publish.
+//
+// Dois jeitos de conectar (IG_LOGIN):
+//   instagram (padrão)  API com login do Instagram, graph.instagram.com. Não
+//                       precisa de Página do Facebook. O token dura 60 dias e
+//                       é renovado sozinho toda semana (guardado no banco).
+//   facebook            API com login do Facebook, graph.facebook.com, token de
+//                       usuário do sistema que não expira.
 //
 // Env:
 //   IG_USER_ID        id da conta do Instagram (não é o @)
-//   IG_ACCESS_TOKEN   token do usuário do sistema (não expira)
+//   IG_ACCESS_TOKEN   token inicial
+//   IG_LOGIN          instagram | facebook
 //   META_GRAPH_VERSION opcional, ex.: v23.0
 
 const VERSAO = process.env.META_GRAPH_VERSION || 'v23.0'
-const BASE = `https://graph.facebook.com/${VERSAO}`
+const LOGIN_INSTAGRAM = (process.env.IG_LOGIN || 'instagram') !== 'facebook'
+const HOST = LOGIN_INSTAGRAM ? 'https://graph.instagram.com' : 'https://graph.facebook.com'
+const BASE = `${HOST}/${VERSAO}`
+const RENOVAR_A_CADA_MS = 7 * 24 * 3600_000
+
+let tokenAtual: string | undefined
+
+async function obterToken(): Promise<string> {
+  if (!LOGIN_INSTAGRAM) return process.env.IG_ACCESS_TOKEN!
+  const doc: any = await InstagramToken.findById('principal').lean()
+  tokenAtual = doc?.token || process.env.IG_ACCESS_TOKEN!
+  return tokenAtual!
+}
+
+// Renova o token do login do Instagram (válido por 60 dias) uma vez por semana.
+export async function renovarTokenSeNecessario(): Promise<void> {
+  if (!LOGIN_INSTAGRAM || !instagramConfigurado()) return
+  const doc: any = await InstagramToken.findById('principal').lean()
+  if (!doc) {
+    // Primeiro uso: guarda o token do .env e renova daqui a ~1 dia (a Meta só
+    // renova tokens com mais de 24 h).
+    await InstagramToken.create({ _id: 'principal', token: process.env.IG_ACCESS_TOKEN!, renovadoEm: new Date(Date.now() - RENOVAR_A_CADA_MS + 24 * 3600_000) })
+    return
+  }
+  if (Date.now() - new Date(doc.renovadoEm).getTime() < RENOVAR_A_CADA_MS) return
+  const atual = doc.token
+  const res = await fetch(
+    `${HOST}/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(atual)}`,
+    { cache: 'no-store' },
+  )
+  const j: any = await res.json().catch(() => ({}))
+  if (!res.ok || !j.access_token) {
+    console.error('[INSTAGRAM] falha ao renovar token:', j.error?.message || res.status)
+    return
+  }
+  await InstagramToken.updateOne(
+    { _id: 'principal' },
+    { $set: { token: j.access_token, renovadoEm: new Date(), expiraEm: new Date(Date.now() + (j.expires_in || 0) * 1000) } },
+    { upsert: true },
+  )
+}
 
 export function instagramConfigurado(): boolean {
   return Boolean(process.env.IG_USER_ID && process.env.IG_ACCESS_TOKEN)
@@ -21,7 +69,7 @@ export function urlPublica(img: string): string {
 }
 
 async function graph(path: string, params: Record<string, string>, method: 'GET' | 'POST' = 'POST') {
-  const qs = new URLSearchParams({ ...params, access_token: process.env.IG_ACCESS_TOKEN! })
+  const qs = new URLSearchParams({ ...params, access_token: tokenAtual || process.env.IG_ACCESS_TOKEN! })
   const url = method === 'GET' ? `${BASE}/${path}?${qs}` : `${BASE}/${path}`
   const res = await fetch(url, method === 'GET' ? { cache: 'no-store' } : { method, body: qs, cache: 'no-store' })
   const json: any = await res.json().catch(() => ({}))
@@ -48,6 +96,7 @@ export async function publicarNoInstagram(imagens: string[], legenda: string): P
   if (!instagramConfigurado()) throw new Error('IG_USER_ID / IG_ACCESS_TOKEN não configurados')
   if (imagens.length < 1 || imagens.length > 10) throw new Error('O post precisa ter de 1 a 10 imagens')
   const ig = process.env.IG_USER_ID!
+  await obterToken()
 
   let creation: string
   if (imagens.length === 1) {
