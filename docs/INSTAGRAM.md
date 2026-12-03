@@ -9,21 +9,17 @@ Publica sozinho no @nrcertifica os posts aprovados da fila.
 
 ## 1. Criar o app da Meta (uma vez)
 
-Isso também resolve o token da API de Conversões (`META_CAPI_TOKEN`), que estava travado porque o usuário do sistema não tinha app.
+O robô usa a **API do Instagram com login do Instagram** (padrão, `IG_LOGIN=instagram`). Não precisa de Página do Facebook. O painel de desenvolvedor só aceita login com um Facebook pessoal (qualquer perfil serve, é só para administrar o app).
 
-1. Em developers.facebook.com, abra **Meus apps > Criar app**. Escolha o tipo **Empresa** (Business) e ligue o app ao portfólio da NR Certifica.
-2. No painel do app, adicione o produto **Instagram** e escolha **API com login do Facebook**.
-3. Em business.facebook.com, vá a **Configurações do negócio > Usuários do sistema**. Use o usuário do sistema que já existe (ou crie um com função Admin) e clique em **Atribuir ativos**:
-   - **Apps:** o app novo, com controle total.
-   - **Páginas:** a página da NR Certifica, com controle total.
-   - **Contas do Instagram:** @nrcertifica, com controle total.
-   - **Pixels / conjuntos de dados:** NR Certifica Site (4503952363187876), com controle total.
-4. Ainda no usuário do sistema, clique em **Gerar novo token**. Escolha o app novo, defina a expiração como **Nunca** e marque estas permissões: `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management`, `ads_management`. Copie o token.
-5. Para descobrir o `IG_USER_ID`, abra no navegador (troque TOKEN):
-   `https://graph.facebook.com/v23.0/me/accounts?fields=name,instagram_business_account&access_token=TOKEN`
-   O número em `instagram_business_account.id` é o `IG_USER_ID`.
+1. Em developers.facebook.com, clique em **Log in** e entre com um Facebook pessoal. Na primeira vez, a Meta pede para **se registrar como desenvolvedor** (aceitar os termos e confirmar o e-mail ou o telefone).
+2. Abra **Meus apps > Criar app**. No caso de uso, escolha **Gerenciar mensagens e conteúdo no Instagram**. Se pedir um portfólio empresarial, escolha o da NR Certifica (ou pule).
+3. No painel do app, abra **Casos de uso > Instagram > Personalizar > Configuração da API com login do Instagram**.
+4. Em **Gerar tokens de acesso**, clique em **Adicionar conta**, entre com o Instagram @nrcertifica e autorize. Depois clique em **Gerar token** e copie o token.
+5. Na mesma linha da conta aparece o **ID** do Instagram: esse é o `IG_USER_ID`.
 
-Se a Meta reclamar de permissão, coloque o app em modo **Ativo**. Para isso ela pede o link de uma política de privacidade.
+O token vale 60 dias, mas o robô renova sozinho toda semana (o token novo fica guardado no banco). Se o robô ficar parado mais de 60 dias, gere um token novo no passo 4.
+
+Alternativa: com uma Página do Facebook ligada ao Instagram e um usuário do sistema no Gerenciador de Negócios, use `IG_LOGIN=facebook` e um token de usuário do sistema que não expira.
 
 ## 2. Configurar a VPS
 
@@ -31,8 +27,7 @@ No `.env.local` da VPS (`/NRCERTIFICA/nrcertifica/.env.local`), acrescente:
 
 ```
 IG_USER_ID=1784...
-IG_ACCESS_TOKEN=EAAG...
-META_CAPI_TOKEN=EAAG...      # pode ser o mesmo token
+IG_ACCESS_TOKEN=IGAA...
 CRON_SECRET=<rode: openssl rand -hex 32>
 ```
 
