@@ -3,7 +3,7 @@ import crypto from 'crypto'
 // Meta Conversions API: envia a compra direto do servidor (webhook do Mercado
 // Pago). Isso pega as vendas por PIX/boleto, em que o aluno não volta para
 // /pagamento/sucesso, e as que o bloqueador de anúncio esconderia do Pixel.
-// Precisa de META_PIXEL_ID (ou NEXT_PUBLIC_META_PIXEL_ID) e META_CAPI_TOKEN.
+// Precisa de META_CAPI_TOKEN no servidor; o Pixel padrão é o "NR Certifica Site".
 
 const sha256 = (v: string) => crypto.createHash('sha256').update(v.trim().toLowerCase()).digest('hex')
 
@@ -18,7 +18,7 @@ type DadosCompra = {
 }
 
 export async function enviarCompraMeta(d: DadosCompra): Promise<void> {
-  const pixel = process.env.META_PIXEL_ID || process.env.NEXT_PUBLIC_META_PIXEL_ID
+  const pixel = process.env.META_PIXEL_ID || process.env.NEXT_PUBLIC_META_PIXEL_ID || '4503952363187876'
   const token = process.env.META_CAPI_TOKEN
   if (!pixel || !token) return
 
