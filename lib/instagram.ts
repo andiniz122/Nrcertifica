@@ -125,3 +125,31 @@ export async function publicarNoInstagram(imagens: string[], legenda: string): P
   } catch {}
   return { id: pub.id, permalink }
 }
+
+export type ContaInstagram = { username?: string; seguidores?: number; posts?: number }
+
+// Confere se o token funciona e traz os dados básicos da conta.
+export async function verificarConta(): Promise<ContaInstagram> {
+  await obterToken()
+  const j = await graph(process.env.IG_USER_ID!, { fields: 'username,followers_count,media_count' }, 'GET')
+  return { username: j.username, seguidores: j.followers_count, posts: j.media_count }
+}
+
+export type MetricasPost = { alcance?: number; curtidas?: number; comentarios?: number; salvamentos?: number; compartilhamentos?: number }
+
+const NOMES: Record<string, keyof MetricasPost> = {
+  reach: 'alcance', likes: 'curtidas', comments: 'comentarios', saved: 'salvamentos', shares: 'compartilhamentos',
+}
+
+// Métricas de um post publicado (insights do Instagram).
+export async function metricasDoPost(mediaId: string): Promise<MetricasPost> {
+  await obterToken()
+  const j = await graph(`${mediaId}/insights`, { metric: Object.keys(NOMES).join(',') }, 'GET')
+  const out: MetricasPost = {}
+  for (const d of j.data || []) {
+    const chave = NOMES[d.name]
+    const v = d.total_value?.value ?? d.values?.[0]?.value
+    if (chave && typeof v === 'number') out[chave] = v
+  }
+  return out
+}

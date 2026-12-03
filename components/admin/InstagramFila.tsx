@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { AlertTriangle, Check, ExternalLink, Pencil, X } from 'lucide-react'
+import { AlertTriangle, Check, ExternalLink, Pencil, Send, X } from 'lucide-react'
 
 type Post = {
   id: string
@@ -14,6 +14,16 @@ type Post = {
   aprovadoPor: string | null
   erro: string | null
   permalink: string | null
+  publicadoEm?: string | null
+  metricas?: {
+    alcance: number | null
+    curtidas: number | null
+    comentarios: number | null
+    salvamentos: number | null
+    compartilhamentos: number | null
+    atualizadoEm: string | null
+    erro: string | null
+  } | null
 }
 
 const COR: Record<string, string> = {
@@ -41,6 +51,7 @@ export function InstagramFila({ posts }: { posts: Post[] }) {
   const [erro, setErro] = useState('')
 
   async function acao(id: string, acao: string, extra: Record<string, string> = {}) {
+    if (acao === 'publicar_agora' && !window.confirm('Publicar este post no Instagram agora?')) return
     setOcupado(true)
     setErro('')
     const r = await fetch('/api/admin/instagram', {
@@ -100,7 +111,13 @@ export function InstagramFila({ posts }: { posts: Post[] }) {
               <p className="whitespace-pre-line text-sm text-gray-700 line-clamp-4">{p.legenda}</p>
             )}
 
-            {p.erro && <p className="mt-2 text-xs text-red-600">Erro: {p.erro}</p>}
+            {p.status === 'publicado' && p.metricas && (
+              <p className="mt-2 text-xs text-gray-600">
+                Alcance <b>{p.metricas.alcance ?? '–'}</b> · Curtidas <b>{p.metricas.curtidas ?? '–'}</b> · Comentários <b>{p.metricas.comentarios ?? '–'}</b> · Salvos <b>{p.metricas.salvamentos ?? '–'}</b> · Compart. <b>{p.metricas.compartilhamentos ?? '–'}</b>
+                {p.metricas.erro && <span className="text-red-600"> (métricas: {p.metricas.erro})</span>}
+              </p>
+            )}
+            {p.erro && p.status !== 'publicado' && <p className="mt-2 text-xs text-red-600">Erro: {p.erro}</p>}
             {p.aprovadoPor && p.status !== 'rascunho' && <p className="mt-2 text-xs text-gray-400">Aprovado por {p.aprovadoPor}</p>}
 
             {!travado && editando !== p.id && (
@@ -108,6 +125,11 @@ export function InstagramFila({ posts }: { posts: Post[] }) {
                 {p.status !== 'aprovado' && (
                   <button disabled={ocupado} onClick={() => acao(p.id, 'aprovar')} className="inline-flex items-center gap-1 rounded-lg bg-green-600 px-3 py-1.5 text-sm text-white">
                     <Check className="w-4 h-4" /> {p.status === 'erro' ? 'Tentar de novo' : 'Aprovar'}
+                  </button>
+                )}
+                {(p.status === 'aprovado' || p.status === 'erro') && (
+                  <button disabled={ocupado} onClick={() => acao(p.id, 'publicar_agora')} className="inline-flex items-center gap-1 rounded-lg bg-brand-red px-3 py-1.5 text-sm text-white">
+                    <Send className="w-4 h-4" /> {ocupado ? 'Publicando…' : 'Postar agora'}
                   </button>
                 )}
                 {p.status === 'aprovado' && (
