@@ -24,6 +24,15 @@ const InstagramPostSchema = new Schema({
   permalink:   String,
   publicadoEm: Date,
   publicandoDesde: Date,
+  metricas: {
+    alcance:           Number,
+    curtidas:          Number,
+    comentarios:       Number,
+    salvamentos:       Number,
+    compartilhamentos: Number,
+    atualizadoEm:      Date,
+    erro:              String,
+  },
   criadoEm:    { type: Date, default: Date.now },
 })
 

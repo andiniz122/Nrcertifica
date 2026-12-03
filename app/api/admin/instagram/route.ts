@@ -4,8 +4,10 @@ import mongoose from 'mongoose'
 import { authOptions } from '../../../../lib/auth'
 import { connectDB } from '../../../../lib/db'
 import InstagramPost from '../../../../models/InstagramPost'
+import { publicarAgora, pausarRobo, verificarSaude, atualizarMetricas, registrar } from '../../../../lib/instagramFila'
 
 export const dynamic = 'force-dynamic'
+export const maxDuration = 300
 
 async function exigirAdmin() {
   const session = await getServerSession(authOptions)
@@ -25,6 +27,24 @@ export async function PATCH(req: NextRequest) {
   if (!session) return NextResponse.json({ error: 'Acesso negado' }, { status: 403 })
   const body = await req.json().catch(() => ({}))
   const { id, acao } = body as { id?: string; acao?: string }
+  const quem = session.user.nome || session.user.email
+
+  // Ações do robô (sem post).
+  if (acao === 'pausar' || acao === 'retomar') {
+    await pausarRobo(acao === 'pausar', quem)
+    return NextResponse.json({ ok: true })
+  }
+  if (acao === 'verificar') {
+    await connectDB()
+    try {
+      await verificarSaude(undefined, true)
+      await atualizarMetricas(undefined, true)
+      return NextResponse.json({ ok: true })
+    } catch (e: any) {
+      return NextResponse.json({ error: `Conexão com o Instagram falhou: ${e?.message || e}` }, { status: 502 })
+    }
+  }
+
   if (!id || !mongoose.isValidObjectId(id)) return NextResponse.json({ error: 'Post inválido' }, { status: 400 })
 
   await connectDB()
@@ -34,10 +54,16 @@ export async function PATCH(req: NextRequest) {
     return NextResponse.json({ error: 'Post já publicado ou em publicação' }, { status: 409 })
   }
 
+  if (acao === 'publicar_agora') {
+    const r = await publicarAgora(id)
+    if (!r.ok) return NextResponse.json({ error: r.erro }, { status: 502 })
+    return NextResponse.json({ ok: true, permalink: r.permalink })
+  }
+
   switch (acao) {
     case 'aprovar':
       post.status = 'aprovado'
-      post.aprovadoPor = session.user.nome || session.user.email
+      post.aprovadoPor = quem
       post.aprovadoEm = new Date()
       post.tentativas = 0
       post.erro = undefined
@@ -67,5 +93,6 @@ export async function PATCH(req: NextRequest) {
       return NextResponse.json({ error: 'Ação inválida' }, { status: 400 })
   }
   await post.save()
+  await registrar('info', acao === 'aprovar' ? 'aprovado' : acao === 'editar' ? 'editado' : acao === 'cancelar' ? 'cancelado' : 'tirado_da_fila', quem ? `por ${quem}` : undefined, post)
   return NextResponse.json({ ok: true, status: post.status })
 }
