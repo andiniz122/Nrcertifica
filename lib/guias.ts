@@ -140,6 +140,108 @@ export const GUIAS: Guia[] = [
     ],
   },
 
+  // ────────────────────── Emissão de certificado NR ──────────────────────
+  {
+    slug: 'certificado-nr-10-eletricista-quem-pode-emitir',
+    rotaCurso: '/nr10',
+    titulo: 'Certificado NR-10 para eletricista: quem pode emitir e o que ele precisa ter',
+    tituloCurto: 'Quem emite o certificado NR',
+    tituloSeo: 'Empresa que Emite Certificado NR-10 para Eletricista: Como Funciona',
+    descricao:
+      'Quem pode emitir o certificado NR-10 do eletricista, o que a NR-01 exige que conste nele, se o curso online vale e como a empresa confere a autenticidade.',
+    resumo:
+      'Procurando uma empresa que emita o certificado NR para eletricista? Veja quem pode emitir, o que o certificado precisa ter para ser aceito e como conferir se ele é verdadeiro.',
+    keywords: [
+      'empresa que emite certificado nr',
+      'emissão de nr para eletricista',
+      'certificado nr 10 eletricista',
+      'certificado nr online',
+      'quem pode emitir certificado nr 10',
+    ],
+    publicadoEm: HOJE,
+    atualizadoEm: HOJE,
+    secoes: [
+      {
+        titulo: 'Quem pode emitir o certificado NR',
+        blocos: [
+          {
+            t: 'p',
+            texto:
+              'Pela NR-01, quem deve promover a capacitação e o treinamento dos trabalhadores é o **empregador**. Ele pode dar o treinamento com equipe própria ou contratar uma empresa de treinamento. Em qualquer caso, o certificado é emitido depois que o trabalhador **conclui o treinamento** e, no caso da NR Certifica, é **aprovado na prova final**.',
+          },
+          {
+            t: 'aviso',
+            texto:
+              'Desconfie de quem oferece "emissão de NR" sem curso e sem prova. Um certificado sem o treinamento por trás não protege o trabalhador nem a empresa em uma fiscalização ou acidente.',
+          },
+        ],
+      },
+      {
+        titulo: 'O que o certificado precisa ter',
+        blocos: [
+          { t: 'p', texto: 'A NR-01 lista o que deve constar no certificado de capacitação:' },
+          {
+            t: 'lista',
+            itens: [
+              'Nome e assinatura do trabalhador.',
+              'Conteúdo programático.',
+              'Carga horária (no NR-10 Básico, mínimo de 40 horas).',
+              'Data e local de realização do treinamento.',
+              'Nome e qualificação dos instrutores.',
+              'Assinatura do responsável técnico do treinamento.',
+            ],
+          },
+          { t: 'p', texto: 'O certificado deve ser entregue ao trabalhador, e a empresa deve arquivar uma cópia.' },
+        ],
+      },
+      {
+        titulo: 'Curso NR online vale?',
+        blocos: [
+          {
+            t: 'p',
+            texto:
+              'Sim. A NR-01 permite treinamentos na modalidade **a distância ou semipresencial**, desde que atendidos os requisitos do seu Anexo II, como projeto pedagógico com responsável técnico, avaliação e ambiente virtual de aprendizagem. O conteúdo prático só pode ser a distância quando a NR específica prevê isso.',
+          },
+        ],
+      },
+      {
+        titulo: 'Trocou de empresa: o certificado continua valendo?',
+        blocos: [
+          {
+            t: 'p',
+            texto:
+              'A nova empresa pode **avaliar** os treinamentos que o trabalhador já fez e **convalidá-los ou complementá-los**, considerando as atividades, o conteúdo e a carga horária cumpridos, e se o treinamento está dentro do prazo da NR. A decisão é da nova empresa, que continua responsável por emitir a certificação.',
+          },
+          { t: 'reciclagem' },
+        ],
+      },
+      {
+        titulo: 'Como conferir se um certificado é verdadeiro',
+        blocos: [
+          {
+            t: 'p',
+            texto:
+              'Todo certificado da NR Certifica tem um código único. Qualquer empresa pode conferir em [nrcertifica.com.br/validar](/validar) o nome do aluno, o curso, a carga horária e a data. Os certificados saem sob responsabilidade técnica do engenheiro Anderson Bicalho Diniz (CREA 254516/MG).',
+          },
+          {
+            t: 'p',
+            texto:
+              'Para o eletricista, o caminho é o [curso NR-10 online](/nr10): 40 horas, prova final e certificado em PDF na hora da aprovação. Quem atua no sistema elétrico de potência precisa também do [NR-10 SEP](/nr10sep). Empresas podem [matricular a equipe em lote](/empresas).',
+          },
+        ],
+      },
+    ],
+    revisar: [
+      'NR-01 1.7.1: empregador promove a capacitação.',
+      'NR-01 1.7.1.1: campos do certificado (nome e assinatura do trabalhador, conteúdo, carga horária, data, local, instrutores, assinatura do responsável técnico). Confirmar se o certificado da NR Certifica traz todos, em especial local, instrutores e assinatura do trabalhador.',
+      'NR-01 1.7.5: certificado disponibilizado ao trabalhador e cópia arquivada.',
+      'NR-01 1.7.11 e 1.7.11.1: EAD/semipresencial conforme Anexo II; prático a distância só se a NR específica prevê. Requisitos do Anexo II citados vieram de resumo, não do texto literal.',
+      'NR-01 1.7.9 / 1.7.10: aproveitamento entre organizações (convalidar ou complementar).',
+      'Conferir o que /validar mostra de fato (nome, curso, carga horária, data).',
+      'Numeração dos itens da NR-01 inferida de fonte secundária (Guia Trabalhista); conferir no texto oficial.',
+    ],
+  },
+
   // ───────────────────────────── NR-10 SEP ─────────────────────────────
   {
     slug: 'diferenca-nr-10-e-nr-10-sep',

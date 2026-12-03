@@ -57,7 +57,7 @@ export default async function LandingNR06() {
                 🦺 NR-06 — Curso Online com Certificado
               </span>
               <h1 className="font-display text-3xl md:text-4xl font-bold mt-2 mb-4 leading-tight">
-                NR-06: Equipamentos de Proteção Individual
+                Curso NR-06 Online: Equipamentos de Proteção Individual
               </h1>
               <p className="text-gray-300 mb-6">
                 Capacitação obrigatória sobre seleção, uso correto, conservação e descarte de EPIs.
