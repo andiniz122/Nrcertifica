@@ -5,6 +5,7 @@ import { useCart } from '../../../../components/CartProvider'
 import { Header } from '../../../../components/Header'
 import { CheckCircle2, BookOpen, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
+import { rastrear } from '../../../../lib/analytics'
 
 function PagamentoSucessoConteudo() {
   const { limparCarrinho } = useCart()
@@ -39,10 +40,16 @@ function PagamentoSucessoConteudo() {
       } catch {}
     }
 
+    const enviarTodos = (valor?: number) => {
+      enviar(valor)
+      // GA4 + Meta Pixel (o Meta deduplica com a Conversions API pelo eventID)
+      rastrear({ nome: 'purchase', orderId, total: valor })
+    }
+
     fetch('/api/orders/' + orderId + '/valor')
       .then((r) => (r.ok ? r.json() : null))
-      .then((d) => enviar(d?.total))
-      .catch(() => enviar(undefined))
+      .then((d) => enviarTodos(d?.total))
+      .catch(() => enviarTodos(undefined))
   }, [params])
 
   return (

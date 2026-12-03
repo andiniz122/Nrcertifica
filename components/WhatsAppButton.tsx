@@ -3,6 +3,7 @@
 import * as React from 'react'
 
 import { usePathname } from 'next/navigation'
+import { rastrear } from '../lib/analytics'
 
 const NUMERO = '5531996178844'
 
@@ -48,6 +49,7 @@ export function WhatsAppButton() {
       target: '_blank',
       rel: 'noopener noreferrer',
       'aria-label': 'Falar no WhatsApp',
+      onClick: () => rastrear({ nome: 'whatsapp_click', pagina: pathname ?? '' }),
       className: CLASSES,
     },
     icone
