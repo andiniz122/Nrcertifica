@@ -1,0 +1,785 @@
+{
+  "curso": "NR-20 - Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis (Intermediário)",
+  "sigla": "NR-20",
+  "carga_horaria": "16h",
+  "validade_anos": 2,
+  "aprovacao_minima": 70,
+  "modulos": [
+    {
+      "id": 1,
+      "titulo": "Inflamáveis e Combustíveis: Características, Propriedades, Perigos e Riscos",
+      "descricao": "Definições da NR-20, ponto de fulgor, limites de inflamabilidade, densidade de vapor, riscos à saúde e cenários de acidente.",
+      "exercicios": [
+        {
+          "id": "NR20-M1-Q1",
+          "enunciado": "Pela NR-20, um líquido é inflamável quando seu ponto de fulgor é:",
+          "alternativas": [
+            "Menor ou igual a 60 °C",
+            "Maior que 93 °C",
+            "Entre 60 °C e 93 °C",
+            "Igual à temperatura ambiente"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Líquido inflamável tem ponto de fulgor ≤ 60 °C. Entre 60 °C e 93 °C ele é classificado como líquido combustível."
+        },
+        {
+          "id": "NR20-M1-Q2",
+          "enunciado": "Em um líquido inflamável, o que efetivamente pega fogo?",
+          "alternativas": [
+            "O líquido em si",
+            "Os vapores liberados pelo líquido",
+            "O recipiente que o contém",
+            "Somente a parte que está em contato com o solo"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Quem queima são os vapores misturados com o ar. Quanto mais volátil o produto, mais vapor ele libera."
+        },
+        {
+          "id": "NR20-M1-Q3",
+          "enunciado": "Uma mistura de vapor com ar ACIMA do Limite Superior de Inflamabilidade (LSI):",
+          "alternativas": [
+            "É totalmente segura em qualquer situação",
+            "Explode sozinha, sem fonte de ignição",
+            "Não queima naquele momento, mas pode entrar na faixa inflamável ao ser diluída com ar",
+            "Só é perigosa em dias quentes"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "Acima do LSI a mistura é rica demais, mas ao ventilar ou abrir o recipiente a concentração passa pela faixa inflamável."
+        },
+        {
+          "id": "NR20-M1-Q4",
+          "enunciado": "Os vapores de gasolina e o GLP, por serem mais pesados que o ar, tendem a:",
+          "alternativas": [
+            "Subir e se acumular sob o telhado",
+            "Dispersar imediatamente sem risco",
+            "Se transformar em líquido ao tocar o chão",
+            "Descer e se acumular em canaletas, poços e locais baixos"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "Vapores mais pesados que o ar escorrem pelo piso e se acumulam em locais baixos, podendo encontrar ignição longe do vazamento."
+        },
+        {
+          "id": "NR20-M1-Q5",
+          "enunciado": "Onde o trabalhador encontra o ponto de fulgor e os perigos de um produto químico?",
+          "alternativas": [
+            "Na Ficha com Dados de Segurança (FDS)",
+            "Na nota fiscal de compra",
+            "No cartão de ponto",
+            "No alvará de funcionamento"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "A FDS (ABNT NBR 14725), fornecida pelo fabricante, traz as propriedades, os perigos e as medidas de controle do produto."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 2,
+      "titulo": "Controles Coletivos e Individuais e Controle de Fontes de Ignição",
+      "descricao": "Hierarquia de controles, contenção, ventilação, detecção, EPI, fontes de ignição, eletricidade estática e áreas classificadas.",
+      "exercicios": [
+        {
+          "id": "NR20-M2-Q1",
+          "enunciado": "Na hierarquia das medidas de controle, o EPI deve ser:",
+          "alternativas": [
+            "A primeira medida a ser adotada",
+            "A última barreira, usada junto com as demais",
+            "Dispensado quando há ventilação",
+            "Usado apenas por visitantes"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "A ordem é eliminação/substituição, proteção coletiva, medidas administrativas e, por último, o EPI."
+        },
+        {
+          "id": "NR20-M2-Q2",
+          "enunciado": "Durante a descarga de um caminhão-tanque, o cabo de aterramento deve ser conectado:",
+          "alternativas": [
+            "Depois de iniciar a descarga",
+            "Apenas em dias de chuva",
+            "Antes de abrir tampas ou conectar mangotes, e retirado por último",
+            "Somente se o motorista solicitar"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "O aterramento descarrega a eletricidade estática gerada no escoamento e deve ser a primeira conexão e a última desconexão."
+        },
+        {
+          "id": "NR20-M2-Q3",
+          "enunciado": "Por que não se deve encher um galão de combustível apoiado sobre a caçamba forrada de uma caminhonete?",
+          "alternativas": [
+            "Porque o galão pode cair",
+            "Porque a gasolina evapora mais rápido",
+            "Porque é proibido pelo Código de Trânsito",
+            "Porque o recipiente isolado acumula eletricidade estática e pode gerar faísca"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "O recipiente deve ficar apoiado no chão, para que as cargas estáticas geradas no enchimento se dissipem."
+        },
+        {
+          "id": "NR20-M2-Q4",
+          "enunciado": "Uma área classificada é:",
+          "alternativas": [
+            "Um local onde pode existir atmosfera explosiva e que exige equipamentos elétricos certificados",
+            "Uma área de acesso restrito a gerentes",
+            "Uma área de lazer da empresa",
+            "O local onde ficam os documentos do prontuário"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Em áreas classificadas (zonas 0, 1 e 2) só podem ser usados equipamentos com certificação Ex adequada."
+        },
+        {
+          "id": "NR20-M2-Q5",
+          "enunciado": "Os explosímetros indicam a concentração de gases e vapores inflamáveis em:",
+          "alternativas": [
+            "Graus Celsius",
+            "Porcentagem do Limite Inferior de Inflamabilidade (% LII)",
+            "Decibéis",
+            "Partes por bilhão de oxigênio"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Os detectores medem em % do LII. Eles precisam de calibração e de teste de resposta antes do uso."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 3,
+      "titulo": "Proteção Contra Incêndio com Inflamáveis",
+      "descricao": "Métodos de extinção, classes de incêndio, agentes extintores, uso do extintor, sistemas fixos e parte prática.",
+      "exercicios": [
+        {
+          "id": "NR20-M3-Q1",
+          "enunciado": "Incêndios em gasolina, etanol e GLP são, em geral, da classe:",
+          "alternativas": [
+            "A",
+            "D",
+            "B",
+            "K"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "Líquidos e gases inflamáveis e combustíveis formam a classe B."
+        },
+        {
+          "id": "NR20-M3-Q2",
+          "enunciado": "Por que não se deve lançar jato pleno de água sobre líquido inflamável em chamas?",
+          "alternativas": [
+            "Porque a água apaga rápido demais",
+            "Porque a água conduz o fogo para cima",
+            "Porque a água é cara",
+            "Porque o jato espalha o líquido e o fogo"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "O jato espalha o produto em chamas. A água é usada para resfriar tanques, cilindros e estruturas."
+        },
+        {
+          "id": "NR20-M3-Q3",
+          "enunciado": "Em um vazamento de gás em chamas, a prioridade é:",
+          "alternativas": [
+            "Fechar a fonte do vazamento, resfriar o entorno e afastar as pessoas",
+            "Apagar a chama imediatamente com o extintor",
+            "Jogar areia sobre a chama",
+            "Esperar o gás acabar sem fazer nada"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Apagar a chama sem fechar o vazamento pode formar uma nuvem de gás que explode mais adiante."
+        },
+        {
+          "id": "NR20-M3-Q4",
+          "enunciado": "Para um incêndio em poça de etanol, a espuma mais indicada é a:",
+          "alternativas": [
+            "Espuma comum de sabão",
+            "Espuma resistente a álcool (AR)",
+            "Espuma expansiva de poliuretano",
+            "Nenhuma: espuma não serve para líquidos"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Produtos polares como o etanol destroem a espuma comum. É preciso espuma resistente a álcool."
+        },
+        {
+          "id": "NR20-M3-Q5",
+          "enunciado": "A parte prática prevista no Anexo I da NR-20 para o Curso Intermediário trata de:",
+          "alternativas": [
+            "Direção defensiva",
+            "Primeiros socorros avançados",
+            "Conhecimento e utilização dos sistemas de segurança contra incêndio existentes na instalação",
+            "Operação de empilhadeiras"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "A prática usa os sistemas reais da instalação e é feita presencialmente, organizada pelo empregador."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 4,
+      "titulo": "Procedimentos em Situações de Emergência com Inflamáveis",
+      "descricao": "Plano de resposta a emergências, sequência de resposta, derramamentos, vazamento de GLP, primeiros cuidados e comunicação de ocorrências.",
+      "exercicios": [
+        {
+          "id": "NR20-M4-Q1",
+          "enunciado": "Qual destas informações todo trabalhador deve saber sobre o Plano de Resposta a Emergências antes de começar a trabalhar?",
+          "alternativas": [
+            "O salário do brigadista",
+            "A data da próxima auditoria",
+            "O número do CNPJ da empresa",
+            "Como dar o alarme, sua rota de fuga, o ponto de encontro e o seu papel"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "O plano só funciona se cada pessoa souber como alertar, por onde sair, onde se reunir e o que fazer."
+        },
+        {
+          "id": "NR20-M4-Q2",
+          "enunciado": "Ao perceber um vazamento de GLP em um ambiente fechado, você deve:",
+          "alternativas": [
+            "Fechar o registro, se for seguro, ventilar o ambiente e não acionar interruptores",
+            "Acender a luz para enxergar melhor",
+            "Ligar um ventilador elétrico comum",
+            "Usar o celular dentro do ambiente para pedir ajuda"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Interruptores e eletrônicos podem gerar faíscas. Feche a fonte e ventile; peça ajuda fora da área."
+        },
+        {
+          "id": "NR20-M4-Q3",
+          "enunciado": "Em uma emergência com vapores inflamáveis, onde você deve se posicionar?",
+          "alternativas": [
+            "Em local baixo, próximo a canaletas",
+            "Com o vento às costas (soprando de você para o vazamento) e em local mais alto",
+            "Dentro da nuvem de vapor, para avaliar melhor",
+            "Do lado para onde o vento sopra"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Assim os vapores são levados para longe de você. Vapores pesados se acumulam em locais baixos."
+        },
+        {
+          "id": "NR20-M4-Q4",
+          "enunciado": "Diante de uma queimadura, o primeiro cuidado correto é:",
+          "alternativas": [
+            "Aplicar pasta de dente",
+            "Estourar as bolhas",
+            "Resfriar com água corrente em temperatura ambiente",
+            "Colocar gelo diretamente sobre a pele"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "Água corrente reduz a temperatura e a dor. Pomadas, gelo e bolhas estouradas pioram a lesão."
+        },
+        {
+          "id": "NR20-M4-Q5",
+          "enunciado": "Uma pessoa está com a roupa em chamas. A orientação correta é:",
+          "alternativas": [
+            "Correr até o chuveiro mais próximo",
+            "Jogar combustível para afastar o fogo",
+            "Tirar a roupa correndo",
+            "Parar, deitar e rolar, abafando as chamas com tecido não sintético"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "Correr aviva o fogo. Parar, deitar e rolar abafa as chamas."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 5,
+      "titulo": "Estudo da NR-20",
+      "descricao": "Abrangência, classificação das instalações, prontuário, análise de riscos, procedimentos, capacitação, atualização e contratadas.",
+      "exercicios": [
+        {
+          "id": "NR20-M5-Q1",
+          "enunciado": "Um posto de serviço que revende combustíveis é classificado pela NR-20, pelo critério de atividade, como instalação:",
+          "alternativas": [
+            "Classe I",
+            "Classe II",
+            "Classe III",
+            "Não é abrangido pela NR-20"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Postos de serviço com inflamáveis e/ou líquidos combustíveis são Classe I pelo critério de atividade."
+        },
+        {
+          "id": "NR20-M5-Q2",
+          "enunciado": "Refinarias e usinas de produção de etanol são instalações:",
+          "alternativas": [
+            "Classe I",
+            "Classe III",
+            "Classe II",
+            "Isentas de classificação"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Refinarias, unidades de processamento de gás natural, petroquímicas e usinas de etanol são Classe III."
+        },
+        {
+          "id": "NR20-M5-Q3",
+          "enunciado": "Quem custeia a capacitação exigida pela NR-20?",
+          "alternativas": [
+            "O próprio trabalhador",
+            "O sindicato",
+            "O empregador, e ela é feita durante o expediente",
+            "O Corpo de Bombeiros"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "A NR-20 determina que a capacitação seja custeada pelo empregador e realizada durante o expediente."
+        },
+        {
+          "id": "NR20-M5-Q4",
+          "enunciado": "Com que periodicidade deve ser feita a atualização do Curso Intermediário em instalações Classe I?",
+          "alternativas": [
+            "Anual",
+            "Bienal",
+            "A cada 5 anos",
+            "Trienal"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "Pela Tabela 2 do Anexo I, a atualização do Intermediário é trienal na Classe I e bienal nas Classes II e III, com 4 horas."
+        },
+        {
+          "id": "NR20-M5-Q5",
+          "enunciado": "O que a NR-20 exige do contratante em relação às empresas contratadas?",
+          "alternativas": [
+            "Informar os riscos e procedimentos da instalação e exigir a capacitação adequada dos trabalhadores das contratadas",
+            "Nada: a segurança é só da contratada",
+            "Pagar o salário dos terceirizados",
+            "Proibir terceirizados de entrar na instalação"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "O contratante informa os riscos, exige capacitação e inclui os terceiros no plano de emergência."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 6,
+      "titulo": "Análise Preliminar de Perigos/Riscos e Permissão para Trabalho com Inflamáveis",
+      "descricao": "Metodologia da APP/APR, matriz de risco, exercício de APR e ciclo da Permissão para Trabalho.",
+      "exercicios": [
+        {
+          "id": "NR20-M6-Q1",
+          "enunciado": "A Análise Preliminar de Riscos (APR) deve ser feita:",
+          "alternativas": [
+            "Depois do acidente, para encontrar culpados",
+            "Antes da tarefa, com a participação de quem vai executá-la",
+            "Apenas uma vez na vida da empresa",
+            "Somente pelo setor de recursos humanos"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "A APR identifica perigos e medidas ANTES da execução, em equipe."
+        },
+        {
+          "id": "NR20-M6-Q2",
+          "enunciado": "Na APR, o risco é avaliado pela combinação de:",
+          "alternativas": [
+            "Custo e prazo",
+            "Temperatura e pressão",
+            "Probabilidade e severidade",
+            "Quantidade de trabalhadores e de máquinas"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "A matriz de risco cruza a probabilidade de ocorrência com a gravidade das consequências."
+        },
+        {
+          "id": "NR20-M6-Q3",
+          "enunciado": "Pela NR-20, a Permissão para Trabalho é exigida, entre outros casos, para:",
+          "alternativas": [
+            "Abastecimento rotineiro de veículos",
+            "Atividades administrativas no escritório",
+            "Limpeza de vidros da loja de conveniência",
+            "Trabalho a quente em áreas sujeitas à formação de atmosferas inflamáveis"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "Atividades com chamas, calor ou centelhas em áreas com possível atmosfera inflamável exigem PT."
+        },
+        {
+          "id": "NR20-M6-Q4",
+          "enunciado": "Durante um serviço sob PT, o alarme de gás dispara. O correto é:",
+          "alternativas": [
+            "Suspender o trabalho e reavaliar as condições",
+            "Terminar rapidamente o serviço",
+            "Desligar o alarme para não incomodar",
+            "Continuar, pois a PT já foi assinada"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Qualquer mudança de condição suspende o trabalho. A PT vale para aquelas condições."
+        },
+        {
+          "id": "NR20-M6-Q5",
+          "enunciado": "Qual destas situações é um erro comum que leva a acidentes com PT?",
+          "alternativas": [
+            "Medir a atmosfera antes e durante o serviço",
+            "Assinar a PT no escritório sem verificar o local",
+            "Bloquear todas as linhas que alimentam o equipamento",
+            "Encerrar a PT após a limpeza da área"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "A PT exige verificação no local. Assinar sem ver as condições reais anula a proteção que ela oferece."
+        }
+      ],
+      "praticas": []
+    }
+  ],
+  "prova_final": {
+    "instrucoes": "Serão sorteadas 10 questões deste banco de 30, cobrindo os 6 módulos. Nota mínima para aprovação: 7/10 (70%). Máximo de 3 tentativas.",
+    "tentativas_maximas": 3,
+    "questoes_sorteadas": 10,
+    "nota_minima": 7,
+    "banco": [
+      {
+        "id": "NR20-PF-Q1",
+        "enunciado": "Um líquido com ponto de fulgor de 75 °C é classificado pela NR-20 como:",
+        "alternativas": [
+          "Líquido inflamável",
+          "Líquido combustível",
+          "Gás inflamável",
+          "Produto não abrangido"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Ponto de fulgor acima de 60 °C e até 93 °C caracteriza líquido combustível."
+      },
+      {
+        "id": "NR20-PF-Q2",
+        "enunciado": "A temperatura de autoignição é aquela em que:",
+        "alternativas": [
+          "A mistura pega fogo sozinha, sem chama ou faísca",
+          "O líquido congela",
+          "O vapor deixa de ser inflamável",
+          "O líquido começa a ferver"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Acima da temperatura de autoignição basta uma superfície quente para inflamar a mistura."
+      },
+      {
+        "id": "NR20-PF-Q3",
+        "enunciado": "O fenômeno em que um recipiente de gás liquefeito aquecido pelo fogo se rompe violentamente, formando bola de fogo, chama-se:",
+        "alternativas": [
+          "Flashover",
+          "Backdraft",
+          "Jato de fogo",
+          "BLEVE"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "O BLEVE ocorre em recipientes de gás liquefeito, como o GLP, aquecidos pelo fogo. Resfriamento e isolamento da área são vitais."
+      },
+      {
+        "id": "NR20-PF-Q4",
+        "enunciado": "O benzeno, presente na gasolina, é preocupante porque:",
+        "alternativas": [
+          "Não tem cheiro",
+          "Só é perigoso em temperaturas negativas",
+          "É cancerígeno e pode causar doenças do sangue",
+          "Apaga incêndios"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "O benzeno é cancerígeno; por isso há regras específicas de exposição em postos revendedores."
+      },
+      {
+        "id": "NR20-PF-Q5",
+        "enunciado": "Para que exista fogo são necessários combustível, comburente, calor e:",
+        "alternativas": [
+          "Água",
+          "Reação em cadeia",
+          "Vento",
+          "Pressão alta"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "O tetraedro do fogo inclui a reação em cadeia que mantém a combustão."
+      },
+      {
+        "id": "NR20-PF-Q6",
+        "enunciado": "Qual destas medidas é um controle coletivo (de engenharia)?",
+        "alternativas": [
+          "Bacia de contenção ao redor de tanques",
+          "Uso de luvas nitrílicas",
+          "Cartaz com instruções",
+          "Exame médico periódico"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Bacias de contenção são proteções coletivas que retêm o produto em caso de vazamento."
+      },
+      {
+        "id": "NR20-PF-Q7",
+        "enunciado": "Equipamentos elétricos instalados em área classificada devem:",
+        "alternativas": [
+          "Ser de qualquer marca, desde que novos",
+          "Ser pintados de vermelho",
+          "Ficar sempre desligados",
+          "Ter certificação Ex adequada à zona"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "Somente equipamentos com certificação Ex apropriada podem ser usados em áreas com possível atmosfera explosiva."
+      },
+      {
+        "id": "NR20-PF-Q8",
+        "enunciado": "A exaustão para captar vapores de solventes mais pesados que o ar deve ficar:",
+        "alternativas": [
+          "Próxima ao teto",
+          "Do lado de fora do prédio, sem dutos",
+          "Próxima ao piso",
+          "Em qualquer altura, tanto faz"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Vapores pesados se acumulam embaixo; a captação deve ser próxima ao piso."
+      },
+      {
+        "id": "NR20-PF-Q9",
+        "enunciado": "Qual das alternativas é uma fonte de ignição comum durante o abastecimento de veículos?",
+        "alternativas": [
+          "Bico com desarme automático",
+          "Motor do veículo ligado",
+          "Placa de sinalização",
+          "Piso de concreto"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Motor ligado e escapamento quente são fontes de ignição. O motor deve estar desligado."
+      },
+      {
+        "id": "NR20-PF-Q10",
+        "enunciado": "Antes de usar um explosímetro portátil, o trabalhador deve:",
+        "alternativas": [
+          "Verificar a calibração e fazer o teste de resposta, conforme o procedimento",
+          "Apenas ligá-lo",
+          "Molhá-lo para resfriar",
+          "Desligar o alarme sonoro"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Detector sem calibração ou sem teste de resposta pode indicar 0% quando há gás."
+      },
+      {
+        "id": "NR20-PF-Q11",
+        "enunciado": "Qual agente extintor quebra a reação em cadeia da combustão?",
+        "alternativas": [
+          "Água",
+          "Areia",
+          "Espuma de sabão",
+          "Pó químico seco"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "O pó químico seco age quimicamente na reação em cadeia e também abafa."
+      },
+      {
+        "id": "NR20-PF-Q12",
+        "enunciado": "O CO₂ perde eficiência quando usado:",
+        "alternativas": [
+          "Em local fechado",
+          "Em equipamento energizado",
+          "Ao ar livre, com vento",
+          "Em fogo classe B"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "O CO₂ age por abafamento e se dispersa com o vento em áreas abertas."
+      },
+      {
+        "id": "NR20-PF-Q13",
+        "enunciado": "Ao combater um princípio de incêndio com extintor portátil, o jato deve ser dirigido:",
+        "alternativas": [
+          "Para o topo das chamas",
+          "Para a base das chamas, em varredura",
+          "Para a fumaça",
+          "Para o ar, acima do fogo"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "O agente deve atingir a base das chamas, onde está o combustível."
+      },
+      {
+        "id": "NR20-PF-Q14",
+        "enunciado": "A espuma mecânica NÃO deve ser usada em:",
+        "alternativas": [
+          "Equipamentos elétricos energizados",
+          "Poças de gasolina",
+          "Tanques de diesel",
+          "Derramamentos de óleo"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "A espuma contém água e conduz eletricidade."
+      },
+      {
+        "id": "NR20-PF-Q15",
+        "enunciado": "A parte prática dos cursos Básico e Intermediário da NR-20 é realizada:",
+        "alternativas": [
+          "Pelo celular, em vídeo",
+          "Somente por leitura da apostila",
+          "Não existe parte prática",
+          "Presencialmente, com os sistemas de segurança contra incêndio da instalação"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "A prática envolve os sistemas da própria instalação e é organizada pelo empregador."
+      },
+      {
+        "id": "NR20-PF-Q16",
+        "enunciado": "A NR-20 exige que o empregador elabore e mantenha:",
+        "alternativas": [
+          "Um plano de marketing",
+          "Um manual de vendas",
+          "Um Plano de Resposta a Emergências da instalação",
+          "Um plano de carreira"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "O item 20.15 trata do plano de resposta a emergências, com cenários, responsáveis, recursos e simulados."
+      },
+      {
+        "id": "NR20-PF-Q17",
+        "enunciado": "Em um derramamento de combustível no posto, uma ação correta é:",
+        "alternativas": [
+          "Lavar o piso com jato de água para o bueiro",
+          "Conter o produto com material absorvente e impedir que chegue à rede de esgoto",
+          "Ligar os veículos para retirá-los rapidamente",
+          "Continuar abastecendo os demais clientes"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "O produto deve ser contido e recolhido; motores ligados são fontes de ignição."
+      },
+      {
+        "id": "NR20-PF-Q18",
+        "enunciado": "Respingo de combustível nos olhos exige:",
+        "alternativas": [
+          "Lavar com água corrente por pelo menos 15 minutos",
+          "Esfregar bem os olhos",
+          "Aplicar colírio e voltar ao trabalho",
+          "Cobrir o olho sem lavar"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "A lavagem prolongada remove o produto. Depois, procure atendimento médico."
+      },
+      {
+        "id": "NR20-PF-Q19",
+        "enunciado": "Ao acionar a equipe externa de emergência, é importante informar:",
+        "alternativas": [
+          "Apenas o endereço",
+          "O horário de almoço da equipe",
+          "Nada: a equipe descobre sozinha",
+          "O produto envolvido, a quantidade, a localização das válvulas e das pessoas"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "Essas informações permitem que a equipe externa escolha a estratégia e os recursos corretos."
+      },
+      {
+        "id": "NR20-PF-Q20",
+        "enunciado": "Os exercícios simulados do plano de resposta a emergências servem para:",
+        "alternativas": [
+          "Cumprir tabela, sem registro",
+          "Substituir a capacitação",
+          "Treinar as pessoas e avaliar se o plano funciona, com registro",
+          "Testar a paciência dos trabalhadores"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "O simulado testa o plano na prática e mostra o que precisa ser corrigido."
+      },
+      {
+        "id": "NR20-PF-Q21",
+        "enunciado": "Pelo critério de capacidade, uma instalação com mais de 10 m³ e até 5.000 m³ de líquidos inflamáveis é:",
+        "alternativas": [
+          "Classe II",
+          "Classe I",
+          "Classe III",
+          "Isenta"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Líquidos acima de 10 m³ até 5.000 m³ caracterizam a Classe I."
+      },
+      {
+        "id": "NR20-PF-Q22",
+        "enunciado": "Quando a instalação se enquadra em duas classes diferentes, prevalece:",
+        "alternativas": [
+          "A classe de maior gradação",
+          "A classe de menor gradação",
+          "A escolha do empregador",
+          "A classe indicada pelo fornecedor de combustível"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "A NR-20 manda adotar a classe de maior gradação."
+      },
+      {
+        "id": "NR20-PF-Q23",
+        "enunciado": "O prontuário da instalação deve reunir, entre outros documentos:",
+        "alternativas": [
+          "Os holerites dos trabalhadores",
+          "As notas fiscais de venda",
+          "O cardápio do refeitório",
+          "O projeto, os procedimentos operacionais, o plano de inspeção e manutenção e a análise de riscos"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "O prontuário concentra a documentação técnica e de segurança da instalação."
+      },
+      {
+        "id": "NR20-PF-Q24",
+        "enunciado": "Para trabalhadores de manutenção e inspeção em instalação Classe III, a NR-20 exige o curso:",
+        "alternativas": [
+          "Básico de 4h",
+          "Iniciação de 3h",
+          "Intermediário de 16h",
+          "Específico de 14h"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Pela Tabela 1 do Anexo I, manutenção e inspeção na Classe III exigem o Intermediário de 16h."
+      },
+      {
+        "id": "NR20-PF-Q25",
+        "enunciado": "A atualização da capacitação deve ser antecipada, entre outros casos, quando:",
+        "alternativas": [
+          "O trabalhador tirar férias",
+          "Houver modificação significativa na instalação",
+          "Mudar o gerente da loja",
+          "A empresa trocar de fornecedor de uniformes"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "A modificação significativa exige atualização em até 30 dias. Acidentes graves também antecipam a atualização."
+      },
+      {
+        "id": "NR20-PF-Q26",
+        "enunciado": "Qual é a sequência correta das etapas de uma APR?",
+        "alternativas": [
+          "Tarefa e etapas, perigos, causas e consequências, avaliação do risco, medidas de controle",
+          "Medidas, tarefa, perigos, risco",
+          "Assinatura, execução, análise",
+          "Execução, acidente, investigação"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "A APR parte da tarefa dividida em etapas e chega às medidas e aos responsáveis."
+      },
+      {
+        "id": "NR20-PF-Q27",
+        "enunciado": "Na matriz de risco, um evento provável e de severidade grave resulta em risco:",
+        "alternativas": [
+          "Baixo",
+          "Médio",
+          "Inexistente",
+          "Alto"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "Alta probabilidade com consequência grave é risco alto e não pode ser aceito sem novas medidas."
+      },
+      {
+        "id": "NR20-PF-Q28",
+        "enunciado": "Uma Permissão para Trabalho deve conter, entre outros itens:",
+        "alternativas": [
+          "A opinião pessoal do executante",
+          "O salário dos executantes",
+          "A análise de riscos, as medidas de controle, as medições de atmosfera e o prazo de validade",
+          "Somente a assinatura do gerente"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "A PT registra o serviço, os riscos, as medidas, as medições, os EPI e as assinaturas."
+      },
+      {
+        "id": "NR20-PF-Q29",
+        "enunciado": "Antes de iniciar um trabalho a quente em equipamento que continha inflamável, é necessário:",
+        "alternativas": [
+          "Apenas abrir a tampa",
+          "Isolar e bloquear as fontes, drenar, limpar e medir a atmosfera",
+          "Usar luvas e começar",
+          "Esperar o fim do expediente"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Equipamento \"vazio\" pode conter resíduo e vapor. Bloqueio, limpeza e medição são obrigatórios."
+      },
+      {
+        "id": "NR20-PF-Q30",
+        "enunciado": "A Permissão para Trabalho vale:",
+        "alternativas": [
+          "Para aquele serviço, naquele local e naquele prazo",
+          "Para qualquer serviço do mês",
+          "Para toda a equipe da empresa, por um ano",
+          "Até que alguém reclame"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Mudou o serviço, o local ou as condições, é preciso nova avaliação."
+      }
+    ]
+  }
+}

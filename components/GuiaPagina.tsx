@@ -67,7 +67,7 @@ function BlocoView({ bloco, guia }: { bloco: Bloco; guia: Guia }) {
   return (
     <>
       <p className="text-gray-700 leading-relaxed mb-4">
-        A periodicidade da reciclagem {curso.nr} é <strong className="font-semibold text-brand-dark">{rec.periodicidade.toLowerCase()}{anos ? ` (a cada ${anos} anos)` : ''}</strong>
+        A periodicidade da reciclagem {curso.nr} é <strong className="font-semibold text-brand-dark">{rec.periodicidade.charAt(0).toLowerCase() + rec.periodicidade.slice(1)}{anos ? ` (a cada ${anos} anos)` : ''}</strong>
         {rec.base ? `, conforme ${rec.base}` : ''}.
         {rec.situacoes?.length ? ' Além do prazo, a reciclagem também é exigida nestas situações:' : ''}
       </p>
