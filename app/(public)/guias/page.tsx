@@ -11,7 +11,7 @@ import { BookOpen, ArrowRight } from 'lucide-react'
 
 const TITULO = 'Guias de NR e Elétrica: validade, reciclagem e quem precisa'
 const DESCRICAO =
-  'Guias práticos sobre NR-10, NR-10 SEP, NR-35, NR-18, NR-12 e NR-06: quem precisa do treinamento, validade e reciclagem. E guias de elétrica predial, comandos elétricos e automação.'
+  'Guias práticos sobre NR-10, NR-10 SEP, NR-35, NR-18, NR-20, NR-12 e NR-06: quem precisa do treinamento, validade e reciclagem. E guias de elétrica predial, comandos elétricos e automação.'
 
 export const metadata: Metadata = {
   title: { absolute: `${TITULO} | ${SITE.nome}` },

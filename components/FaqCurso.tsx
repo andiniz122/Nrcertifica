@@ -40,7 +40,7 @@ function perguntas(curso: Curso): Pergunta[] {
         p: `De quanto em quanto tempo preciso fazer a reciclagem da ${curso.nr}?`,
         r: (
           <>
-            A periodicidade é {rec.periodicidade.toLowerCase()}{anos ? ` (a cada ${anos} anos)` : ''}{rec.base ? `, conforme ${rec.base}` : ''}.
+            A periodicidade é {rec.periodicidade.charAt(0).toLowerCase() + rec.periodicidade.slice(1)}{anos ? ` (a cada ${anos} anos)` : ''}{rec.base ? `, conforme ${rec.base}` : ''}.
             {rec.situacoes?.length ? <> Além do prazo, a reciclagem também é exigida em caso de: {rec.situacoes.map((s) => s.replace(/\.$/, '').toLowerCase()).join('; ')}.</> : null}
             {rec.temPagina ? <> Veja a <Link href={`${curso.rota}/reciclagem`} className="text-brand-red underline">reciclagem {curso.nr}</Link>.</> : null}
           </>

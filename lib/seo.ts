@@ -281,6 +281,47 @@ export const CURSOS: Curso[] = [
     },
   },
   {
+    rota: '/nr20',
+    slugBanco: 'nr20-intermediario',
+    nr: 'NR-20',
+    nome: 'NR-20 — Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis (Intermediário)',
+    nomeCurto: 'NR-20 — Inflamáveis e Combustíveis',
+    h1: 'NR-20 Intermediário: Segurança com Inflamáveis e Combustíveis',
+    credencial: 'Certificado de treinamento NR-20 — Curso Intermediário (parte teórica)',
+    tituloSeo: 'Curso NR-20 Online Intermediário 16h com Certificado',
+    descricaoSeo:
+      'Curso NR-20 online, parte teórica do Curso Intermediário (16h EAD): inflamáveis, fontes de ignição, combate a incêndio, emergências, estudo da NR-20, APR e Permissão para Trabalho. Para postos de combustíveis, manutenção e inspeção. Certificado sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
+    descricaoOg:
+      'NR-20 Intermediário online: 16h EAD sobre inflamáveis e combustíveis, prova online e certificado PDF imediato. CREA 254516/MG.',
+    cargaHoraria: '16h',
+    cargaHoras: 16,
+    workload: 'PT16H',
+    preco: 97,
+    keywords: [
+      'curso NR-20 online',
+      'NR-20 intermediário',
+      'NR 20 inflamáveis e combustíveis',
+      'curso NR-20 frentista',
+      'NR-20 com certificado',
+      'treinamento NR-20 EAD',
+    ],
+    ativo: true,
+    reciclagem: {
+      periodicaFixa: true,
+      periodicidade: 'Trienal na Classe I e bienal nas Classes II e III',
+      base: 'NR-20, Anexo I, Tabela 2 (curso de atualização de 4 horas)',
+      // Sem validFor: o prazo depende da classe da instalação (3 ou 2 anos).
+      validFor: null,
+      temPagina: false,
+      situacoes: [
+        'Histórico de acidentes ou incidentes que indique necessidade de nova capacitação.',
+        'Modificação significativa na instalação (atualização em até 30 dias).',
+        'Ferimento por explosão ou queimadura de 2º ou 3º grau com internação (em até 45 dias).',
+        'Morte de trabalhador (em até 90 dias).',
+      ],
+    },
+  },
+  {
     rota: '/nr12',
     slugBanco: 'nr12-basico',
     nr: 'NR-12',
