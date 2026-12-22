@@ -128,7 +128,7 @@ export default async function Home() {
                 <span className="block text-brand-gold">na hora.</span>
               </h1>
               <p className="text-white text-lg mb-3">
-                {CURSOS_ATIVOS.filter(c => c.nr.startsWith('NR')).map(c => c.nr).join(' • ')}
+                {Array.from(new Set(CURSOS_ATIVOS.filter(c => c.nr.startsWith('NR')).map(c => c.nr))).join(' • ')}
                 {' '}· Elétrica Predial · Comandos · Arduino
               </p>
               <p className="text-white/65 text-base leading-relaxed mb-8 max-w-md">

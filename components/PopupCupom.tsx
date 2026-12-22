@@ -21,7 +21,9 @@ function gravar(k: string, v: string) { try { localStorage.setItem(k, v) } catch
 
 export function PopupCupom() {
   const pathname = usePathname() || ''
-  const curso = CURSOS.find((c) => c.ativo && c.slugBanco && (pathname === c.rota || pathname.startsWith(c.rota + '/')))
+  const vendaveis = CURSOS.filter((c) => c.ativo && c.slugBanco)
+  // Rota exata primeiro: /nr20/basico e um curso proprio, nao o de /nr20.
+  const curso = vendaveis.find((c) => pathname === c.rota) ?? vendaveis.find((c) => pathname.startsWith(c.rota + '/'))
   const [aberto, setAberto] = useState(false)
   const [nome, setNome] = useState('')
   const [whats, setWhats] = useState('')

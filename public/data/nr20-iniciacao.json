@@ -1,0 +1,333 @@
+{
+  "curso": "NR-20 - Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis (Iniciação)",
+  "sigla": "NR-20",
+  "carga_horaria": "3h",
+  "validade_anos": 0,
+  "aprovacao_minima": 70,
+  "modulos": [
+    {
+      "id": 1,
+      "titulo": "Inflamáveis: Características, Perigos e Fontes de Ignição",
+      "descricao": "Quem faz a Iniciação, inflamáveis e combustíveis, comportamento dos vapores, riscos à saúde, fontes de ignição e regras de acesso à área.",
+      "exercicios": [
+        {
+          "id": "NR20I-M1-Q1",
+          "enunciado": "O Curso de Iniciação da NR-20 é destinado a quem:",
+          "alternativas": [
+            "Entra na área com inflamáveis, mas não tem contato direto com o processo",
+            "Opera bombas e tanques de inflamáveis",
+            "Faz manutenção em tanques",
+            "Trabalha só em escritório fora da instalação"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Quem entra na área sem contato direto com o processo faz a Iniciação (3h). Operação e manutenção exigem cursos maiores."
+        },
+        {
+          "id": "NR20I-M1-Q2",
+          "enunciado": "Na gasolina, o que pega fogo?",
+          "alternativas": [
+            "O líquido",
+            "O vapor que ela libera",
+            "Apenas o tanque",
+            "Nada, gasolina não queima"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Quem queima é o vapor, que muitas vezes não é visível."
+        },
+        {
+          "id": "NR20I-M1-Q3",
+          "enunciado": "O vapor de gasolina e o GLP tendem a se acumular:",
+          "alternativas": [
+            "No teto",
+            "Dentro do celular",
+            "Em ralos, canaletas e locais baixos",
+            "Em lugar nenhum: somem na hora"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "São mais pesados que o ar e descem, podendo andar até uma fonte de ignição."
+        },
+        {
+          "id": "NR20I-M1-Q4",
+          "enunciado": "Qual destas é uma fonte de ignição?",
+          "alternativas": [
+            "Placa de sinalização",
+            "Cone de isolamento",
+            "Calçado de segurança",
+            "Cigarro aceso"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "Chamas, faíscas, eletricidade, estática e superfícies quentes podem inflamar vapores."
+        },
+        {
+          "id": "NR20I-M1-Q5",
+          "enunciado": "Ao sentir cheiro forte de combustível na área, você deve:",
+          "alternativas": [
+            "Afastar-se e avisar imediatamente",
+            "Acender um isqueiro para ver melhor",
+            "Ignorar, é normal",
+            "Ligar o carro e sair acelerando"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Cheiro forte indica vapor. Afaste-se, não crie ignição e avise o responsável."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 2,
+      "titulo": "Controles Coletivos e Individuais e Procedimentos Básicos de Emergência",
+      "descricao": "Proteções coletivas, EPI, sequência de resposta, situações comuns, primeiros cuidados, deveres e direito de recusa.",
+      "exercicios": [
+        {
+          "id": "NR20I-M2-Q1",
+          "enunciado": "Para que servem as bacias de contenção e canaletas?",
+          "alternativas": [
+            "Decoração",
+            "Guardar ferramentas",
+            "Segurar o produto em caso de vazamento",
+            "Escoar água da chuva para dentro do tanque"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "São proteções coletivas que evitam que o vazamento se espalhe."
+        },
+        {
+          "id": "NR20I-M2-Q2",
+          "enunciado": "Sobre os extintores e hidrantes, é correto:",
+          "alternativas": [
+            "Colocar caixas na frente para organizar",
+            "Retirá-los da área à noite",
+            "Usá-los como apoio",
+            "Nunca bloquear o acesso a eles"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "O acesso aos equipamentos de combate a incêndio deve estar sempre livre."
+        },
+        {
+          "id": "NR20I-M2-Q3",
+          "enunciado": "Em um vazamento, por que não acionar interruptores perto do local?",
+          "alternativas": [
+            "Porque podem gerar faísca e inflamar os vapores",
+            "Para economizar energia",
+            "Porque é proibido acender luz de dia",
+            "Não há motivo"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Interruptores e aparelhos comuns geram faíscas capazes de inflamar a mistura."
+        },
+        {
+          "id": "NR20I-M2-Q4",
+          "enunciado": "Diante de uma queimadura, faça:",
+          "alternativas": [
+            "Pomada e gelo",
+            "Água corrente sobre o local e chame o socorro",
+            "Estoure as bolhas",
+            "Passe combustível para limpar"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "Água corrente é o primeiro cuidado. Pomadas, gelo e bolhas estouradas pioram a lesão."
+        },
+        {
+          "id": "NR20I-M2-Q5",
+          "enunciado": "O direito de recusa (NR-01) permite ao trabalhador:",
+          "alternativas": [
+            "Faltar ao trabalho sem avisar",
+            "Escolher não usar EPI",
+            "Interromper atividade em situação de risco grave e iminente, avisando a liderança",
+            "Recusar qualquer tarefa que não goste"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "Diante de risco grave e iminente, o trabalhador pode se recusar, comunicando a liderança."
+        }
+      ],
+      "praticas": []
+    }
+  ],
+  "prova_final": {
+    "instrucoes": "Serão sorteadas 10 questões deste banco de 15, cobrindo os 2 módulos. Nota mínima para aprovação: 7/10 (70%). Máximo de 3 tentativas.",
+    "tentativas_maximas": 3,
+    "questoes_sorteadas": 10,
+    "nota_minima": 7,
+    "banco": [
+      {
+        "id": "NR20I-PF-Q1",
+        "enunciado": "Pela NR-20, um líquido com ponto de fulgor de 20 °C é:",
+        "alternativas": [
+          "Combustível",
+          "Não perigoso",
+          "Inflamável",
+          "Um gás"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Ponto de fulgor até 60 °C caracteriza líquido inflamável."
+      },
+      {
+        "id": "NR20I-PF-Q2",
+        "enunciado": "A gasolina contém benzeno, que é:",
+        "alternativas": [
+          "Um perfume",
+          "Uma substância cancerígena",
+          "Um agente extintor",
+          "Inofensivo"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "O benzeno é cancerígeno; evite respirar vapores."
+      },
+      {
+        "id": "NR20I-PF-Q3",
+        "enunciado": "Encher galão de combustível dentro do porta-malas é perigoso porque:",
+        "alternativas": [
+          "Pode gerar faísca de eletricidade estática",
+          "Suja o carro",
+          "Gasta mais combustível",
+          "Não há perigo"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "O recipiente isolado acumula carga estática; o galão deve ficar no chão."
+      },
+      {
+        "id": "NR20I-PF-Q4",
+        "enunciado": "Superfícies quentes, como o escapamento, podem:",
+        "alternativas": [
+          "Esfriar os vapores",
+          "Apagar incêndios",
+          "Neutralizar o benzeno",
+          "Inflamar os vapores mesmo sem chama"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "A autoignição ocorre quando a mistura toca superfície muito quente."
+      },
+      {
+        "id": "NR20I-PF-Q5",
+        "enunciado": "Em área onde o celular é proibido, você deve:",
+        "alternativas": [
+          "Usar só para mensagens",
+          "Usar no modo silencioso",
+          "Não usar o aparelho",
+          "Usar só à noite"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Aparelhos comuns não são certificados para áreas com atmosfera inflamável."
+      },
+      {
+        "id": "NR20I-PF-Q6",
+        "enunciado": "Fazer solda ou usar esmerilhadeira na área sem permissão da empresa é:",
+        "alternativas": [
+          "Permitido se for rápido",
+          "Proibido: só com Permissão para Trabalho",
+          "Permitido se o chefe não estiver",
+          "Obrigatório"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Serviços que geram calor ou faísca exigem Permissão para Trabalho."
+      },
+      {
+        "id": "NR20I-PF-Q7",
+        "enunciado": "Cones e fitas isolando uma descarga de caminhão-tanque significam que:",
+        "alternativas": [
+          "A área está isolada e não deve ser atravessada",
+          "Você pode passar por dentro se estiver com pressa",
+          "É área de estacionamento",
+          "A descarga acabou"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Isolamentos existem para manter pessoas e ignições longe da operação."
+      },
+      {
+        "id": "NR20I-PF-Q8",
+        "enunciado": "O EPI:",
+        "alternativas": [
+          "Substitui todas as outras medidas",
+          "É opcional",
+          "Só serve para visitantes",
+          "Protege o trabalhador, mas não substitui as demais regras"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "O EPI é a última barreira; as regras e proteções coletivas continuam valendo."
+      },
+      {
+        "id": "NR20I-PF-Q9",
+        "enunciado": "Ao ouvir o alarme de emergência, você deve:",
+        "alternativas": [
+          "Continuar o que estava fazendo",
+          "Ir ver o que aconteceu",
+          "Seguir a rota de fuga até o ponto de encontro",
+          "Ligar o carro e sair"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Siga o plano: rota de fuga, ponto de encontro e aguarde orientações."
+      },
+      {
+        "id": "NR20I-PF-Q10",
+        "enunciado": "Ao se afastar de um vazamento de vapores, posicione-se:",
+        "alternativas": [
+          "Em local baixo, perto de ralos",
+          "Com o vento às costas e longe de locais baixos",
+          "Do lado para onde o vento sopra",
+          "Dentro da nuvem de vapor"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Assim os vapores vão para longe de você."
+      },
+      {
+        "id": "NR20I-PF-Q11",
+        "enunciado": "Pessoa com a roupa em chamas deve:",
+        "alternativas": [
+          "Parar, deitar e rolar",
+          "Correr",
+          "Abanar as chamas",
+          "Ficar parada em pé"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Correr aviva o fogo; rolar abafa as chamas."
+      },
+      {
+        "id": "NR20I-PF-Q12",
+        "enunciado": "O extintor só deve ser usado por você se:",
+        "alternativas": [
+          "Qualquer fogo, de qualquer tamanho",
+          "Ninguém estiver olhando",
+          "O fogo estiver no teto",
+          "For treinado, o fogo for pequeno e houver rota de saída às costas"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "Princípio de incêndio, com treinamento e caminho de saída garantido."
+      },
+      {
+        "id": "NR20I-PF-Q13",
+        "enunciado": "Respingo de combustível nos olhos exige:",
+        "alternativas": [
+          "Esfregar",
+          "Usar colírio e voltar ao trabalho",
+          "Lavar com água corrente por pelo menos 15 minutos",
+          "Nada"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Lavagem prolongada e depois atendimento médico."
+      },
+      {
+        "id": "NR20I-PF-Q14",
+        "enunciado": "Ao perceber cheiro de gás em ambiente fechado, você deve:",
+        "alternativas": [
+          "Acender a luz",
+          "Não acionar interruptores, ventilar se for seguro, sair e avisar",
+          "Fechar portas e janelas",
+          "Ligar um ventilador comum"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Evite qualquer faísca, ventile e afaste-se."
+      },
+      {
+        "id": "NR20I-PF-Q15",
+        "enunciado": "É dever do trabalhador:",
+        "alternativas": [
+          "Avisar sobre vazamentos e condições inseguras",
+          "Esconder vazamentos para não atrasar o serviço",
+          "Desligar detectores de gás",
+          "Bloquear rotas de fuga"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Comunicar condições inseguras é dever de todos."
+      }
+    ]
+  }
+}

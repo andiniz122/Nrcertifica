@@ -1,0 +1,333 @@
+{
+  "curso": "NR-20 - Atualização (Básico e Intermediário)",
+  "sigla": "NR-20",
+  "carga_horaria": "4h",
+  "validade_anos": 0,
+  "aprovacao_minima": 70,
+  "modulos": [
+    {
+      "id": 1,
+      "titulo": "Revisão: Inflamáveis, Fontes de Ignição, Incêndio e Emergências",
+      "descricao": "Periodicidade e antecipação da atualização, conceitos essenciais, erros frequentes com ignição, revisão de combate a incêndio e de emergências.",
+      "exercicios": [
+        {
+          "id": "NR20A-M1-Q1",
+          "enunciado": "Com que periodicidade deve ser feita a atualização do Curso Básico da NR-20?",
+          "alternativas": [
+            "Trienal",
+            "Anual",
+            "Bienal",
+            "Não há atualização"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Pela Tabela 2 do Anexo I, a atualização do Básico é trienal, com 4 horas."
+        },
+        {
+          "id": "NR20A-M1-Q2",
+          "enunciado": "Quem define o conteúdo do curso de atualização da NR-20?",
+          "alternativas": [
+            "O sindicato",
+            "O empregador",
+            "O Corpo de Bombeiros",
+            "O próprio trabalhador"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "O item 20.12.9 diz que o conteúdo da atualização é estabelecido pelo empregador."
+        },
+        {
+          "id": "NR20A-M1-Q3",
+          "enunciado": "Após modificação significativa na instalação, a atualização deve ser feita em até:",
+          "alternativas": [
+            "1 ano",
+            "3 anos",
+            "30 dias",
+            "Não precisa"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "Modificação significativa antecipa a atualização, que deve ocorrer em até 30 dias."
+        },
+        {
+          "id": "NR20A-M1-Q4",
+          "enunciado": "Qual é um erro frequente que gera ignição na descarga de combustível?",
+          "alternativas": [
+            "Aterrar o caminhão antes de abrir as tampas",
+            "Desligar o motor",
+            "Isolar a área com cones",
+            "Abrir tampas e conectar mangotes antes de aterrar"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "O aterramento deve ser a primeira conexão e a última desconexão."
+        },
+        {
+          "id": "NR20A-M1-Q5",
+          "enunciado": "Um tanque \"vazio\" de gasolina:",
+          "alternativas": [
+            "Pode conter vapor e explodir",
+            "Não oferece risco",
+            "Pode ser soldado sem medição",
+            "Vira tanque de água"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Vapores residuais tornam o equipamento \"vazio\" perigoso."
+        }
+      ],
+      "praticas": []
+    },
+    {
+      "id": 2,
+      "titulo": "NR-20 em Dia: Responsabilidades, APR, Permissão para Trabalho e Lições de Acidentes",
+      "descricao": "Exigências centrais da NR-20, gestão de mudanças, revisão de APR e PT e padrões que se repetem nos acidentes.",
+      "exercicios": [
+        {
+          "id": "NR20A-M2-Q1",
+          "enunciado": "O prontuário da instalação inclui, entre outros:",
+          "alternativas": [
+            "Fotos da festa de fim de ano",
+            "Contracheques",
+            "Procedimentos operacionais, análise de riscos e plano de resposta a emergências",
+            "Cardápio"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "O prontuário reúne a documentação técnica e de segurança."
+        },
+        {
+          "id": "NR20A-M2-Q2",
+          "enunciado": "Antes de uma mudança na instalação, é preciso:",
+          "alternativas": [
+            "Nada, basta executar",
+            "Desligar os detectores",
+            "Avisar só depois",
+            "Avaliar novos perigos e atualizar análise de riscos, procedimentos e treinamento"
+          ],
+          "resposta_correta": 3,
+          "explicacao": "A gestão de mudanças evita os acidentes que acontecem logo após alterações."
+        },
+        {
+          "id": "NR20A-M2-Q3",
+          "enunciado": "Na APR, um risco classificado como alto:",
+          "alternativas": [
+            "Não é aceito sem novas medidas",
+            "É aceito para não atrasar",
+            "É ignorado",
+            "Vira risco baixo automaticamente"
+          ],
+          "resposta_correta": 0,
+          "explicacao": "Risco alto exige mais medidas ou a tarefa não é executada."
+        },
+        {
+          "id": "NR20A-M2-Q4",
+          "enunciado": "A Permissão para Trabalho deve ser liberada:",
+          "alternativas": [
+            "No escritório, sem ir ao local",
+            "No local, após verificar as medidas e medir a atmosfera",
+            "Por telefone",
+            "Depois do serviço"
+          ],
+          "resposta_correta": 1,
+          "explicacao": "A PT só protege se as condições forem verificadas no local."
+        },
+        {
+          "id": "NR20A-M2-Q5",
+          "enunciado": "Em relação às empresas contratadas, o contratante deve:",
+          "alternativas": [
+            "Não informar nada",
+            "Dispensar PT para terceiros",
+            "Informar os riscos e exigir a capacitação dos terceiros",
+            "Proibir o uso de EPI"
+          ],
+          "resposta_correta": 2,
+          "explicacao": "A NR-20 exige que o contratante informe os riscos e cobre a capacitação."
+        }
+      ],
+      "praticas": []
+    }
+  ],
+  "prova_final": {
+    "instrucoes": "Serão sorteadas 10 questões deste banco de 15, cobrindo os 2 módulos. Nota mínima para aprovação: 7/10 (70%). Máximo de 3 tentativas.",
+    "tentativas_maximas": 3,
+    "questoes_sorteadas": 10,
+    "nota_minima": 7,
+    "banco": [
+      {
+        "id": "NR20A-PF-Q1",
+        "enunciado": "A atualização do Intermediário em instalação Classe II é:",
+        "alternativas": [
+          "Anual",
+          "Trienal",
+          "Bienal",
+          "Quinquenal"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "Intermediário: trienal na Classe I e bienal nas Classes II e III."
+      },
+      {
+        "id": "NR20A-PF-Q2",
+        "enunciado": "Qual a carga horária do curso de atualização do Básico e do Intermediário?",
+        "alternativas": [
+          "2 horas",
+          "4 horas",
+          "8 horas",
+          "16 horas"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "A Tabela 2 do Anexo I prevê 4 horas."
+      },
+      {
+        "id": "NR20A-PF-Q3",
+        "enunciado": "Após morte de trabalhador em acidente na instalação, a atualização deve ocorrer em até:",
+        "alternativas": [
+          "90 dias",
+          "30 dias",
+          "45 dias",
+          "1 ano"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "O item 20.12.9.1 prevê atualização em até 90 dias nesse caso."
+      },
+      {
+        "id": "NR20A-PF-Q4",
+        "enunciado": "O explosímetro mede a concentração de vapores em:",
+        "alternativas": [
+          "Graus Celsius",
+          "Litros",
+          "Decibéis",
+          "% do LII"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "A leitura é em porcentagem do Limite Inferior de Inflamabilidade."
+      },
+      {
+        "id": "NR20A-PF-Q5",
+        "enunciado": "Vapores de gasolina se acumulam:",
+        "alternativas": [
+          "Sob o telhado",
+          "Somente dentro do tanque",
+          "Em locais baixos",
+          "Em lugar nenhum"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "São mais pesados que o ar."
+      },
+      {
+        "id": "NR20A-PF-Q6",
+        "enunciado": "Para fogo em poça de etanol, a espuma indicada é:",
+        "alternativas": [
+          "Comum",
+          "Resistente a álcool (AR)",
+          "De poliuretano",
+          "Nenhuma"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "O etanol destrói a espuma comum."
+      },
+      {
+        "id": "NR20A-PF-Q7",
+        "enunciado": "Por que não lançar jato pleno de água em líquido inflamável em chamas?",
+        "alternativas": [
+          "Porque espalha o produto e o fogo",
+          "Porque a água acaba rápido",
+          "Porque é caro",
+          "Porque gera eletricidade"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "A água serve para resfriar estruturas e recipientes."
+      },
+      {
+        "id": "NR20A-PF-Q8",
+        "enunciado": "Em vazamento de gás em chamas, a prioridade é:",
+        "alternativas": [
+          "Apagar a chama",
+          "Ventilar com ventilador comum",
+          "Jogar areia",
+          "Fechar a fonte e resfriar o entorno"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "Apagar a chama sem fechar a fonte pode formar nuvem explosiva."
+      },
+      {
+        "id": "NR20A-PF-Q9",
+        "enunciado": "Encher galões sobre caçamba forrada de plástico:",
+        "alternativas": [
+          "É seguro",
+          "É exigido pela norma",
+          "Pode gerar faísca por eletricidade estática",
+          "Reduz vapores"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "O galão deve ficar apoiado no chão."
+      },
+      {
+        "id": "NR20A-PF-Q10",
+        "enunciado": "Um padrão comum em acidentes com inflamáveis é:",
+        "alternativas": [
+          "Excesso de medições de atmosfera",
+          "Bloqueio incompleto das linhas que alimentam o equipamento",
+          "APR feita com a equipe",
+          "Área limpa ao encerrar a PT"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Toda entrada de produto e energia deve ser identificada e bloqueada."
+      },
+      {
+        "id": "NR20A-PF-Q11",
+        "enunciado": "A gestão de mudanças é importante porque:",
+        "alternativas": [
+          "Muitos acidentes acontecem logo após mudanças",
+          "Dispensa treinamento",
+          "Substitui a APR",
+          "Só vale para refinarias"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "Novos equipamentos, produtos e equipes trazem riscos novos."
+      },
+      {
+        "id": "NR20A-PF-Q12",
+        "enunciado": "Durante um serviço sob PT, o vento muda e surge cheiro de produto. O correto é:",
+        "alternativas": [
+          "Terminar rápido",
+          "Desligar o detector",
+          "Ignorar",
+          "Parar e reavaliar"
+        ],
+        "resposta_correta": 3,
+        "explicacao": "Mudou a condição, pare e reavalie."
+      },
+      {
+        "id": "NR20A-PF-Q13",
+        "enunciado": "A comunicação de ocorrências graves exigida pela NR-20 é feita:",
+        "alternativas": [
+          "Apenas ao cliente",
+          "Somente nas redes sociais",
+          "Ao órgão regional do Ministério do Trabalho e ao sindicato",
+          "Não é exigida"
+        ],
+        "resposta_correta": 2,
+        "explicacao": "O item 20.16 trata da comunicação de ocorrências."
+      },
+      {
+        "id": "NR20A-PF-Q14",
+        "enunciado": "Postos de serviço de combustíveis são instalações:",
+        "alternativas": [
+          "Classe II",
+          "Classe I",
+          "Classe III",
+          "Não classificadas"
+        ],
+        "resposta_correta": 1,
+        "explicacao": "Pelo critério de atividade, postos de serviço são Classe I."
+      },
+      {
+        "id": "NR20A-PF-Q15",
+        "enunciado": "O curso de atualização online cobre:",
+        "alternativas": [
+          "A revisão teórica; a empresa complementa com as mudanças e recursos da sua instalação",
+          "Todas as obrigações da empresa",
+          "A parte prática obrigatória",
+          "Nada de útil"
+        ],
+        "resposta_correta": 0,
+        "explicacao": "O conteúdo da atualização é definido pelo empregador, que pode complementá-lo."
+      }
+    ]
+  }
+}
