@@ -20,7 +20,7 @@ const BASE = SITE.url
 export const metadata: Metadata = {
   title: 'Certificado NR Online: Cursos NR-10, NR-35, NR-06 e NR-12',
   description:
-    'Cursos NR online com certificado: NR-10, NR-10 SEP, NR-35, NR-18, NR-12 e NR-06. Estude no seu ritmo, faça a prova e receba o certificado NR em PDF na hora, com código de validação e responsável técnico CREA 254516/MG.',
+    'Cursos NR online com certificado: NR-10, NR-10 SEP, NR-35, NR-18, NR-20, NR-12 e NR-06. Estude no seu ritmo, faça a prova e receba o certificado NR em PDF na hora, com código de validação e responsável técnico CREA 254516/MG.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'NR Certifica — Cursos NR e Elétrica Online com Certificado Válido',
@@ -65,7 +65,7 @@ const jsonLdHome = {
 }
 
 /** Ordem de exibição na vitrine — o primeiro leva o selo "mais procurado". */
-const VITRINE = ['NR-10', 'ELÉTRICA', 'COMANDOS', 'ARDUINO', 'NR-10 SEP', 'NR-35', 'NR-18', 'NR-12', 'NR-06']
+const VITRINE = ['NR-10', 'ELÉTRICA', 'COMANDOS', 'ARDUINO', 'NR-10 SEP', 'NR-35', 'NR-18', 'NR-20', 'NR-12', 'NR-06']
   .map(nr => CURSOS.find(c => c.nr === nr))
   .filter((c): c is (typeof CURSOS)[number] => Boolean(c && c.ativo))
 
@@ -75,6 +75,7 @@ const RESUMO: Record<string, string> = {
   'NR-10 SEP': 'Sistema Elétrico de Potência',
   'NR-35': 'Trabalho em Altura',
   'NR-18': 'Segurança na Construção Civil',
+  'NR-20': 'Inflamáveis e Combustíveis',
   'NR-12': 'Máquinas e Equipamentos',
   'NR-06': 'Equipamentos de Proteção Individual',
   'ELÉTRICA': 'Instalações Elétricas Prediais',

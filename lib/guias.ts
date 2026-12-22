@@ -460,6 +460,83 @@ export const GUIAS: Guia[] = [
     ],
   },
 
+  // ─────────────────────────────── NR-20 ───────────────────────────────
+  {
+    slug: 'nr-20-qual-curso-fazer',
+    rotaCurso: '/nr20',
+    titulo: 'NR-20: qual curso fazer (Iniciação, Básico, Intermediário ou Avançado) e de quanto em quanto tempo renovar',
+    tituloCurto: 'NR-20: qual curso fazer',
+    tituloSeo: 'NR-20: Qual Curso Fazer, Classes I, II e III e Atualização',
+    publicadoEm: '2026-12-17',
+    atualizadoEm: '2026-12-17',
+    descricao:
+      'Entenda como a NR-20 define o curso de cada trabalhador pela classe da instalação e pela atividade, qual curso o frentista precisa e de quanto em quanto tempo fazer a atualização.',
+    resumo:
+      'A NR-20 trata do trabalho com inflamáveis e combustíveis. O curso exigido depende da classe da instalação e do que o trabalhador faz. Veja a tabela e o prazo de atualização.',
+    keywords: ['qual curso nr 20 fazer', 'nr 20 frentista', 'nr 20 classe 1', 'nr 20 intermediário', 'nr 20 validade', 'curso nr 20'],
+    secoes: [
+      {
+        titulo: 'O que é a NR-20',
+        blocos: [
+          {
+            t: 'p',
+            texto:
+              'A NR-20 é a norma de **segurança e saúde no trabalho com inflamáveis e combustíveis**. Ela vale para a extração, produção, armazenamento, transferência, manuseio e manipulação desses produtos: postos de combustíveis, bases de distribuição, engarrafadoras de GLP, refinarias, usinas de etanol e indústrias que armazenam inflamáveis.',
+          },
+        ],
+      },
+      {
+        titulo: 'As classes de instalação',
+        blocos: [
+          {
+            t: 'lista',
+            itens: [
+              '**Classe I:** postos de serviço e distribuição canalizada de gás até 18 kgf/cm², ou armazenamento acima de 10 m³ até 5.000 m³ de líquidos (gases: acima de 2 t até 60 t).',
+              '**Classe II:** engarrafadoras de gases inflamáveis, transporte dutoviário, ou armazenamento acima de 5.000 m³ até 50.000 m³ de líquidos (gases: acima de 60 t até 600 t).',
+              '**Classe III:** refinarias, processamento de gás natural, petroquímicas e usinas de etanol, ou armazenamento acima de 50.000 m³ de líquidos (gases: acima de 600 t).',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Qual curso cada trabalhador precisa',
+        blocos: [
+          {
+            t: 'lista',
+            itens: [
+              '**Atividade específica, pontual e de curta duração:** Básico (4h na Classe I, 6h na II, 8h na III).',
+              '**Manutenção e inspeção:** Intermediário (12h na Classe I, 14h na II, 16h na III).',
+              '**Operação e atendimento a emergências:** Intermediário 12h na Classe I, Avançado I 20h na Classe II e Avançado II 32h na Classe III.',
+              '**Segurança e saúde no trabalho (SESMT):** Específico (14h na Classe II, 16h na III).',
+              '**Entra na área sem contato direto com o processo:** Iniciação (3h).',
+            ],
+          },
+          {
+            t: 'p',
+            texto:
+              'O **frentista** de posto opera a instalação (Classe I), por isso precisa do **Intermediário**. O curso de 16h atende qualquer classe para manutenção e inspeção e já inclui todo o conteúdo do Básico.',
+          },
+          {
+            t: 'aviso',
+            texto:
+              'Os cursos Básico, Intermediário e Avançados têm uma **parte prática** sobre os sistemas de combate a incêndio da instalação. Ela é presencial e fica a cargo do empregador; o curso online cobre a parte teórica.',
+          },
+        ],
+      },
+      {
+        titulo: 'De quanto em quanto tempo renovar',
+        blocos: [{ t: 'reciclagem' }],
+      },
+    ],
+    revisar: [
+      'Classes I, II e III (item 20.4 e Tabela 1 do Anexo I) e regra de que a atividade prevalece, conferidas na redação da Portaria SEPRT 1.360/2019 (gov.br).',
+      'Tabela de cursos por classe e atividade e cargas horárias (Anexo I, Tabela 1).',
+      'Afirmação de que o frentista (operação, Classe I) precisa do Intermediário 12h.',
+      'Critério do curso de Iniciação (entra na área sem contato direto com o processo) — de memória, não confirmado no texto lido.',
+      'Parte prática presencial: NR-01 1.7.9.1 permite prática a distância só se a NR específica prever; a NR-20 não prevê.',
+    ],
+  },
+
   // ─────────────────────────────── NR-12 ───────────────────────────────
   {
     slug: 'nr-12-treinamento-maquinas',
