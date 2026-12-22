@@ -7,9 +7,9 @@ import {
 import { useState, useRef, useEffect } from 'react'
 import { useCart } from './CartProvider'
 import { Logo } from './Logo'
-import { CURSOS } from '../lib/seo'
+import { CURSOS, ehRotaPrincipal } from '../lib/seo'
 
-const CURSOS_MENU = CURSOS.filter(c => c.ativo)
+const CURSOS_MENU = CURSOS.filter(c => c.ativo && ehRotaPrincipal(c))
 
 export function Header() {
   const { data: session } = useSession()

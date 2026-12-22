@@ -296,7 +296,7 @@ export const CURSOS: Curso[] = [
     cargaHoraria: '16h',
     cargaHoras: 16,
     workload: 'PT16H',
-    preco: 97,
+    preco: 119,
     keywords: [
       'curso NR-20 online',
       'NR-20 intermediário',
@@ -311,6 +311,102 @@ export const CURSOS: Curso[] = [
       periodicidade: 'Trienal na Classe I e bienal nas Classes II e III',
       base: 'NR-20, Anexo I, Tabela 2 (curso de atualização de 4 horas)',
       // Sem validFor: o prazo depende da classe da instalação (3 ou 2 anos).
+      validFor: null,
+      temPagina: false,
+      situacoes: [
+        'Histórico de acidentes ou incidentes que indique necessidade de nova capacitação.',
+        'Modificação significativa na instalação (atualização em até 30 dias).',
+        'Ferimento por explosão ou queimadura de 2º ou 3º grau com internação (em até 45 dias).',
+        'Morte de trabalhador (em até 90 dias).',
+      ],
+    },
+  },
+  {
+    rota: '/nr20/basico',
+    slugBanco: 'nr20-basico',
+    nr: 'NR-20',
+    nome: 'NR-20 — Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis (Básico)',
+    nomeCurto: 'NR-20 Básico',
+    h1: 'NR-20 Básico: Segurança com Inflamáveis e Combustíveis',
+    credencial: 'Certificado de treinamento NR-20 — Curso Básico (parte teórica)',
+    tituloSeo: 'Curso NR-20 Básico Online 8h com Certificado',
+    descricaoSeo:
+      'Curso NR-20 Básico online, parte teórica de 8h EAD para atividades específicas, pontuais e de curta duração em instalações com inflamáveis: perigos, fontes de ignição, combate a incêndio e emergências. Certificado sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
+    descricaoOg:
+      'NR-20 Básico online: 8h EAD sobre inflamáveis e combustíveis, prova online e certificado PDF imediato. CREA 254516/MG.',
+    cargaHoraria: '8h',
+    cargaHoras: 8,
+    workload: 'PT8H',
+    preco: 97,
+    validadeAnos: 3,
+    keywords: ['curso NR-20 básico', 'NR-20 básico online', 'NR 20 básico 8 horas', 'treinamento NR-20 básico EAD'],
+    ativo: true,
+    reciclagem: {
+      periodicaFixa: true,
+      periodicidade: 'Trienal',
+      base: 'NR-20, Anexo I, Tabela 2 (curso de atualização de 4 horas)',
+      validFor: 'P3Y',
+      temPagina: false,
+      situacoes: [
+        'Histórico de acidentes ou incidentes que indique necessidade de nova capacitação.',
+        'Modificação significativa na instalação (atualização em até 30 dias).',
+        'Ferimento por explosão ou queimadura de 2º ou 3º grau com internação (em até 45 dias).',
+        'Morte de trabalhador (em até 90 dias).',
+      ],
+    },
+  },
+  {
+    rota: '/nr20/iniciacao',
+    slugBanco: 'nr20-iniciacao',
+    nr: 'NR-20',
+    nome: 'NR-20 — Segurança e Saúde no Trabalho com Inflamáveis e Combustíveis (Iniciação)',
+    nomeCurto: 'NR-20 Iniciação',
+    h1: 'NR-20 Iniciação: Curso de 3h para Quem Entra na Área',
+    credencial: 'Certificado de treinamento NR-20 — Curso de Iniciação',
+    tituloSeo: 'Curso NR-20 Iniciação Online 3h com Certificado',
+    descricaoSeo:
+      'Curso NR-20 Iniciação online, 3h EAD, para quem entra na área com inflamáveis sem contato direto com o processo: limpeza, vigilância, conveniência e apoio. Certificado em PDF sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
+    descricaoOg:
+      'NR-20 Iniciação online: 3h EAD, prova online e certificado PDF imediato. CREA 254516/MG.',
+    cargaHoraria: '3h',
+    cargaHoras: 3,
+    workload: 'PT3H',
+    preco: 69,
+    validadeAnos: 0,
+    keywords: ['curso NR-20 iniciação', 'NR-20 iniciação online', 'NR 20 3 horas', 'NR-20 integração'],
+    ativo: true,
+    reciclagem: {
+      periodicaFixa: false,
+      periodicidade: null,
+      base:
+        'A NR-20 não fixa periodicidade de atualização para o Curso de Iniciação. Nova capacitação é exigida conforme a análise de riscos e quando o trabalhador muda para uma atividade que exige outro curso.',
+      validFor: null,
+      temPagina: false,
+    },
+  },
+  {
+    rota: '/nr20/atualizacao',
+    slugBanco: 'nr20-atualizacao',
+    nr: 'NR-20',
+    nome: 'NR-20 — Curso de Atualização (Básico e Intermediário)',
+    nomeCurto: 'NR-20 Atualização',
+    h1: 'Atualização NR-20 Online: Reciclagem de 4h',
+    credencial: 'Certificado de treinamento NR-20 — Curso de Atualização',
+    tituloSeo: 'Atualização NR-20 Online 4h (Reciclagem) com Certificado',
+    descricaoSeo:
+      'Curso de atualização NR-20 online (reciclagem), 4h EAD, para quem já fez o Básico ou o Intermediário: trienal no Básico e no Intermediário Classe I, bienal nas Classes II e III. Certificado sob responsabilidade de Engenheiro de Segurança do Trabalho (CREA 254516/MG).',
+    descricaoOg:
+      'Atualização NR-20 online: 4h EAD, prova online e certificado PDF imediato. CREA 254516/MG.',
+    cargaHoraria: '4h',
+    cargaHoras: 4,
+    workload: 'PT4H',
+    preco: 69,
+    keywords: ['reciclagem NR-20', 'atualização NR-20', 'reciclagem NR-20 online', 'NR-20 vencida', 'NR 20 reciclagem 4 horas'],
+    ativo: true,
+    reciclagem: {
+      periodicaFixa: true,
+      periodicidade: 'Trienal no Básico e no Intermediário Classe I e bienal no Intermediário Classes II e III',
+      base: 'NR-20, Anexo I, Tabela 2',
       validFor: null,
       temPagina: false,
       situacoes: [
@@ -518,6 +614,14 @@ export const CURSOS: Curso[] = [
 ]
 
 export const CURSOS_ATIVOS = CURSOS.filter((c) => c.ativo)
+
+/**
+ * Curso de rota de primeiro nivel (/nr20, e nao /nr20/basico). Menus e rodape
+ * mostram so estes; os demais niveis de uma NR sao listados na propria landing.
+ */
+export function ehRotaPrincipal(c: Curso): boolean {
+  return c.rota.split('/').length === 2
+}
 
 export function getCurso(rota: string): Curso {
   const curso = CURSOS.find((c) => c.rota === rota)

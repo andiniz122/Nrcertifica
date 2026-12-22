@@ -468,7 +468,7 @@ export const GUIAS: Guia[] = [
     tituloCurto: 'NR-20: qual curso fazer',
     tituloSeo: 'NR-20: Qual Curso Fazer, Classes I, II e III e Atualização',
     publicadoEm: '2026-12-17',
-    atualizadoEm: '2026-12-17',
+    atualizadoEm: '2026-12-22',
     descricao:
       'Entenda como a NR-20 define o curso de cada trabalhador pela classe da instalação e pela atividade, qual curso o frentista precisa e de quanto em quanto tempo fazer a atualização.',
     resumo:
@@ -514,7 +514,7 @@ export const GUIAS: Guia[] = [
           {
             t: 'p',
             texto:
-              'O **frentista** de posto opera a instalação (Classe I), por isso precisa do **Intermediário**. O curso de 16h atende qualquer classe para manutenção e inspeção e já inclui todo o conteúdo do Básico.',
+              'O **frentista** de posto opera a instalação (Classe I), por isso precisa do **[Intermediário](/nr20)**. O curso de 16h atende qualquer classe para manutenção e inspeção e já inclui todo o conteúdo do Básico. Também há o [Básico de 8h](/nr20/basico), a [Iniciação de 3h](/nr20/iniciacao) e a [atualização de 4h](/nr20/atualizacao).',
           },
           {
             t: 'aviso',
@@ -532,7 +532,7 @@ export const GUIAS: Guia[] = [
       'Classes I, II e III (item 20.4 e Tabela 1 do Anexo I) e regra de que a atividade prevalece, conferidas na redação da Portaria SEPRT 1.360/2019 (gov.br).',
       'Tabela de cursos por classe e atividade e cargas horárias (Anexo I, Tabela 1).',
       'Afirmação de que o frentista (operação, Classe I) precisa do Intermediário 12h.',
-      'Critério do curso de Iniciação (entra na área sem contato direto com o processo) — de memória, não confirmado no texto lido.',
+      'Critério do curso de Iniciação: item 20.12.5 (entra na área sem contato direto com o processo); 20.12.4 para quem só recebe informações. Conferido no texto do gov.br em 2026-12-22.',
       'Parte prática presencial: NR-01 1.7.9.1 permite prática a distância só se a NR específica prever; a NR-20 não prevê.',
     ],
   },

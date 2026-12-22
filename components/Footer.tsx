@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Mail, Shield, MessageCircle, BadgeCheck, BookOpen } from 'lucide-react'
 import { Logo } from './Logo'
-import { CURSOS, SITE, RESPONSAVEL } from '../lib/seo'
+import { CURSOS, SITE, RESPONSAVEL, ehRotaPrincipal } from '../lib/seo'
 
 export function Footer() {
   return (
@@ -26,7 +26,7 @@ export function Footer() {
         <div>
           <p className="font-semibold text-white mb-3 text-sm">Cursos</p>
           <ul className="space-y-2 text-sm">
-            {CURSOS.map((curso) =>
+            {CURSOS.filter(ehRotaPrincipal).map((curso) =>
               curso.ativo ? (
                 <li key={curso.rota}>
                   <Link href={curso.rota} className="hover:text-white transition-colors">

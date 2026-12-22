@@ -13,7 +13,7 @@ export const runtime = 'nodejs'
  * Curso de NR e muito compartilhado por WhatsApp: preview quebrado mata o clique.
  */
 export function generateStaticParams() {
-  return [{ slug: ['default'] }, ...CURSOS.filter((c) => c.ativo).map((c) => ({ slug: [c.rota.slice(1)] }))]
+  return [{ slug: ['default'] }, ...CURSOS.filter((c) => c.ativo).map((c) => ({ slug: c.rota.slice(1).split('/') }))]
 }
 
 const VERMELHO = '#dc2626'
