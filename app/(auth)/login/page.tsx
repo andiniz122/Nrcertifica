@@ -18,18 +18,19 @@ function LoginForm() {
     setCarregando(true)
     setErro('')
     const res = await signIn('credentials', { email: form.email, senha: form.senha, redirect: false })
-    if (res?.ok) { router.push(redirect) } else { setErro('E-mail ou senha incorretos'); setCarregando(false) }
+    if (res?.ok) { router.push(redirect) } else { setErro('E-mail/CPF ou senha incorretos'); setCarregando(false) }
   }
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <div>
-        <label className="block text-sm font-medium text-gray-700 mb-1">E-mail</label>
-        <input type="email" required value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-red" placeholder="seu@email.com" />
+        <label className="block text-sm font-medium text-gray-700 mb-1">E-mail ou CPF</label>
+        <input type="text" autoComplete="username" required value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-red" placeholder="seu@email.com ou 000.000.000-00" />
       </div>
       <div>
         <label className="block text-sm font-medium text-gray-700 mb-1">Senha</label>
         <input type="password" required value={form.senha} onChange={e => setForm(f => ({ ...f, senha: e.target.value }))} className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-red" placeholder="••••••••" />
+        <p className="text-right mt-2"><Link href="/esqueci-senha" className="text-sm text-brand-red font-semibold hover:underline">Esqueci minha senha</Link></p>
       </div>
       {erro && <p className="text-red-500 text-sm text-center">{erro}</p>}
       <button type="submit" disabled={carregando} className="btn-primary w-full justify-center py-3.5 disabled:opacity-50">
