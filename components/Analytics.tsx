@@ -21,7 +21,14 @@ function PixelPageView() {
   return null
 }
 
+// Sem GA4/Pixel aqui: o endereço desta tela traz o link de uso único da senha,
+// e ele não pode ir para terceiros.
+const SEM_RASTREIO = ['/definir-senha']
+
 export function Analytics() {
+  const pathname = usePathname()
+  if (SEM_RASTREIO.includes(pathname ?? '')) return null
+
   return (
     <>
       <Script

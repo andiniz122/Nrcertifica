@@ -87,6 +87,26 @@ server {
 certbot --nginx -d nrcertifica.com.br -d www.nrcertifica.com.br
 ```
 
+## Recuperação de senha
+`/esqueci-senha` recebe CPF ou e-mail e manda um link de uso único (2 horas) para o e-mail do cadastro.
+A senha nova é criada em `/definir-senha`, a mesma tela dos links do `gerar-link-senha.cjs`.
+
+O envio sai pelo Postfix da própria VPS (`127.0.0.1:25`), como `contato@nrcertifica.com.br`, sem configurar nada.
+Para usar outro servidor, defina no `.env.local`:
+```
+EMAIL_SMTP_HOST=
+EMAIL_SMTP_PORT=
+EMAIL_SMTP_USER=
+EMAIL_SMTP_PASS=
+EMAIL_FROM="NR Certifica <contato@nrcertifica.com.br>"
+```
+Para conferir o envio sem mexer em nenhuma conta: `node scripts/testar-email.js voce@exemplo.com`
+
+Funcionário cadastrado pela empresa sem e-mail não recebe o link. O RH gera a senha dele em `/empresa`,
+na chave ao lado do nome.
+
+Testes: `npx tsc --outDir /tmp/teste-senha --module commonjs --target es2020 --lib es2022,dom --esModuleInterop --skipLibCheck lib/recuperarSenha.test.ts && node /tmp/teste-senha/recuperarSenha.test.js`
+
 ## Mercado Pago — Webhook
 Configure no painel do MP a URL:
 ```
